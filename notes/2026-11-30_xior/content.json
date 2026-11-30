@@ -5,7 +5,7 @@
   "cover": {
     "headline": "Xior: full buildings, a heavy balance sheet",
     "sub1": "30 November 2026 · Syz Research",
-    "notice": "Prices are as of the close on 27 November 2026. Company figures come from the nine-month results published on 23 October 2026, the half-year results of 6 August 2026 and, for the split by country, the nine-month 2025 presentation. Yields, multiples, market value and the discount to net asset value are Syz calculations. This note is not a recommendation for any individual investor.",
+    "notice": "Prices are as of the close on 27 November 2026. Company figures come from the nine-month results and presentation of 23 October 2026 and the half-year results of 6 August 2026. Yields, multiples, market value and the discount to net asset value are Syz calculations. This note is not a recommendation for any individual investor.",
     "kpis": [
       [
         "Occupancy",
@@ -56,7 +56,7 @@
         "p": "Student rents are politically visible. In the Netherlands, one of Xior's two home markets, the Affordable Rent Act of July 2024 extended a points-based rent cap to a much larger part of the private market, and heavier taxes on rental property have pushed small landlords out. That deepens the shortage but caps what owners can charge. The government has also sought to slow the intake of international students into English-taught courses. Rent caps, taxes and visa rules can each cut into the growth that drives the case, and they change faster than a building can be repositioned."
       },
       {
-        "p": "Financing costs are the other slow-moving pressure. Debt raised before 2022 was cheap and largely hedged; as hedges and loans roll off, it is refinanced at higher rates, absorbing part of the rental growth. Xior's average cost of debt was about 3.05% in the first quarter, 89% hedged for an average of 4.6 years: manageable today, a drag in the years ahead."
+        "p": "Financing costs are the other slow-moving pressure. Debt raised before 2022 was cheap and largely hedged; as hedges and loans roll off, it is refinanced at higher rates, absorbing part of the rental growth. Xior's average cost of debt rose from 3.05% in the first quarter to 3.19% in the third, with 90% hedged for an average of 4.3 years: manageable today, a drag in the years ahead."
       },
       {
         "sub2": "What this means for investors"
@@ -97,19 +97,19 @@
         "h3": "1. What the company does"
       },
       {
-        "p": "Xior is a Belgian real estate investment trust, listed in Brussels since 2015, that owns and runs student housing in eight countries: Belgium, the Netherlands, Spain, Portugal, Poland, Germany, Denmark and Sweden, with about 22,000 lettable units. The EUR 939m purchase of Basecamp in 2022 took it into Germany and the Nordics, and also lifted its debt."
+        "p": "Xior is a Belgian real estate investment trust, listed in Brussels since 2015, that owns and runs student housing in 42 cities in eight countries: Belgium, the Netherlands, Spain, Portugal, Poland, Germany, Denmark and Sweden, with about 22,300 lettable units. The EUR 939m purchase of Basecamp in 2022 took it into Germany and the Nordics, and also lifted its debt."
       },
       {
         "h3": "2. Why it could do well"
       },
       {
-        "p": "Operations are at their best. Occupancy reached 98.5% at the end of September and like-for-like rents rose 4.62%; management expects at least 4.4% for the full year. Nine-month EPRA earnings, the recurring profit of a property company, rose 6% to EUR 74.0m. Guidance is EPRA earnings per share of EUR 2.30 for 2026 and EUR 2.40 for 2027, with dividends of EUR 1.84 and EUR 1.92 (80% payout). Property values have stabilised, up 0.95% since January on higher rents."
+        "p": "Operations are at their best. Occupancy reached 98.5% at the end of September and like-for-like rents rose 4.62%; management expects at least 4.4% for the full year. Nine-month EPRA earnings, the recurring profit of a property company, rose 6% to EUR 74.0m. Guidance, confirmed on 23 October, is EPRA earnings per share of EUR 2.30 for 2026, and EUR 2.40 for 2027 as set in August, with dividends of EUR 1.84 and EUR 1.92 (80% payout). Property values have stabilised, up 0.95% since January on higher rents."
       },
       {
         "h3": "3. What sets it apart"
       },
       {
-        "p": "It is the only listed pure play on continental student housing, with scale in fragmented markets, locations close to universities and its own operating platform. A small active pipeline of EUR 171m means growth now comes mainly from rents in existing buildings."
+        "p": "It is the only listed pure play on continental student housing, with scale in fragmented markets, locations close to universities and its own operating platform. The active pipeline, about 1,100 units costing EUR 171m, is nearly paid for, with only EUR 5m left to spend, and should add about EUR 10m of rent; growth now comes mainly from existing buildings."
       }
     ],
     "right": [
@@ -123,7 +123,7 @@
         "h3": "5. Main risks"
       },
       {
-        "p": "Leverage above target, with rates staying high. Refinancing at higher cost as hedges expire. Rent regulation, mainly in the Netherlands (about a third of units), and curbs on international students. Disposals below book value. Size and liquidity: with a market value of about EUR 1.2bn and about EUR 1.4m of shares traded a day on average over three months, Xior is too small for many large funds, a sizeable order can move the price, and selling can take days in a stressed market. A change of finance chief during deleveraging: the CFO leaves at the end of 2026 and the successor, a former sell-side analyst, starts by 1 February 2027, subject to regulatory approval."
+        "p": "Leverage above target, with rates staying high. Refinancing at higher cost as hedges expire. Rent regulation, mainly in the Netherlands (43% of portfolio value), and curbs on international students. Disposals below book value. Size and liquidity: with a market value of about EUR 1.2bn and about EUR 1.4m of shares traded a day on average over three months, Xior is too small for many large funds, a sizeable order can move the price, and selling can take days in a stressed market. A change of finance chief during deleveraging: the CFO leaves at the end of 2026 and the successor, a former sell-side analyst, starts by 1 February 2027, subject to regulatory approval."
       },
       {
         "h3": "6. What to watch next"
@@ -154,52 +154,60 @@
   ],
   "geo": {
     "title": "Where Xior's buildings are",
-    "intro": "Xior owns or is completing about 25,500 student units in 42 cities across eight countries. The Netherlands and Belgium, where the company started, still hold more than half of the units; Poland, Spain and Portugal, the markets management sees as most undersupplied, hold about a third. The split below counts units, including committed projects, at 30 September 2025, the latest breakdown the company has published; the split by value can differ, since rents and values per unit vary widely between cities.",
+    "intro": "Xior owns about 22,300 lettable units in 42 cities across eight countries, rising to about 25,500 once projects under way are delivered. The Netherlands and Belgium, where the company started, hold 59% of the portfolio by value; Poland, Spain and Portugal, the markets management sees as most undersupplied, hold 24% of the value but 36% of the units, as values per unit are lower there.",
     "rows": [
       [
         "Netherlands",
-        8715,
-        16,
-        "Amsterdam, Delft, Groningen, Breda, Maastricht"
+        43,
+        6908,
+        15,
+        "Amsterdam, Breda, Delft, Eindhoven, Enschede, Groningen, Leeuwarden, Leiden, Maastricht, Rotterdam, The Hague, Utrecht, Vaals, Venlo, Wageningen"
       ],
       [
         "Belgium",
-        4989,
+        16,
+        4372,
         8,
-        "Leuven, Ghent, Brussels, Antwerp"
-      ],
-      [
-        "Poland",
-        3767,
-        4,
-        "Warsaw, Wroclaw, Lodz"
+        "Antwerp, Brussels, Ghent, Hasselt, Leuven, Liège/Seraing, Mechelen, Namur"
       ],
       [
         "Spain",
-        2773,
+        12,
+        2473,
         6,
-        "Madrid, Barcelona, Granada, Malaga"
+        "Barcelona, Granada, Madrid, Malaga, Seville, Zaragoza"
+      ],
+      [
+        "Denmark",
+        12,
+        1786,
+        3,
+        "Aarhus, Copenhagen, Lyngby"
+      ],
+      [
+        "Poland",
+        7,
+        3767,
+        5,
+        "Katowice, Krakow, Lodz, Warsaw, Wroclaw"
       ],
       [
         "Portugal",
-        2236,
+        5,
+        1704,
         2,
         "Lisbon, Porto"
       ],
       [
-        "Denmark",
-        1786,
-        3,
-        "Copenhagen, Aarhus"
-      ],
-      [
         "Germany",
+        2,
         675,
         2,
         "Leipzig, Potsdam"
       ],
       [
         "Sweden",
+        2,
         583,
         1,
         "Malmö"
@@ -210,53 +218,93 @@
         52.37,
         4.9
       ],
+      "Breda": [
+        51.59,
+        4.78
+      ],
       "Delft": [
         52.01,
         4.36
+      ],
+      "Eindhoven": [
+        51.44,
+        5.47
+      ],
+      "Enschede": [
+        52.22,
+        6.89
       ],
       "Groningen": [
         53.22,
         6.57
       ],
-      "Breda": [
-        51.59,
-        4.78
+      "Leeuwarden": [
+        53.2,
+        5.8
+      ],
+      "Leiden": [
+        52.16,
+        4.49
       ],
       "Maastricht": [
         50.85,
         5.69
       ],
-      "Leuven": [
-        50.88,
-        4.7
+      "Rotterdam": [
+        51.92,
+        4.48
       ],
-      "Ghent": [
-        51.05,
-        3.72
+      "The Hague": [
+        52.08,
+        4.3
       ],
-      "Brussels": [
-        50.85,
-        4.35
+      "Utrecht": [
+        52.09,
+        5.12
+      ],
+      "Vaals": [
+        50.77,
+        6.02
+      ],
+      "Venlo": [
+        51.37,
+        6.17
+      ],
+      "Wageningen": [
+        51.97,
+        5.66
       ],
       "Antwerp": [
         51.22,
         4.4
       ],
-      "Warsaw": [
-        52.23,
-        21.01
+      "Brussels": [
+        50.85,
+        4.35
       ],
-      "Wroclaw": [
-        51.11,
-        17.03
+      "Ghent": [
+        51.05,
+        3.72
       ],
-      "Lodz": [
-        51.76,
-        19.46
+      "Hasselt": [
+        50.93,
+        5.34
       ],
-      "Madrid": [
-        40.42,
-        -3.7
+      "Leuven": [
+        50.88,
+        4.7
+      ],
+      "Liège": [
+        50.63,
+        5.57
+      ],
+      "Mechelen": [
+        51.03,
+        4.48
+      ],
+      "Namur": [
+        50.47,
+        4.87
       ],
       "Barcelona": [
         41.39,
@@ -266,9 +314,53 @@
         37.18,
         -3.6
       ],
+      "Madrid": [
+        40.42,
+        -3.7
+      ],
       "Malaga": [
         36.72,
         -4.42
+      ],
+      "Seville": [
+        37.39,
+        -5.98
+      ],
+      "Zaragoza": [
+        41.65,
+        -0.89
+      ],
+      "Aarhus": [
+        56.16,
+        10.2
+      ],
+      "Copenhagen": [
+        55.68,
+        12.57
+      ],
+      "Lyngby": [
+        55.78,
+        12.5
+      ],
+      "Katowice": [
+        50.26,
+        19.02
+      ],
+      "Krakow": [
+        50.06,
+        19.94
+      ],
+      "Lodz": [
+        51.76,
+        19.46
+      ],
+      "Warsaw": [
+        52.23,
+        21.01
+      ],
+      "Wroclaw": [
+        51.11,
+        17.03
       ],
       "Lisbon": [
         38.72,
@@ -277,14 +369,6 @@
       "Porto": [
         41.15,
         -8.61
-      ],
-      "Copenhagen": [
-        55.68,
-        12.57
-      ],
-      "Aarhus": [
-        56.16,
-        10.2
       ],
       "Leipzig": [
         51.34,
@@ -304,19 +388,19 @@
         "sub2": "What the map means for an investor"
       },
       {
-        "p": "Concentration is in regulated markets. About 54% of units are in the Netherlands and Belgium. Dutch rent rules and student-intake policy therefore matter more to the earnings than any single growth market."
+        "p": "Concentration is in regulated markets. The Netherlands alone is 43% of the portfolio value and, with Belgium, 59%. Dutch rent rules and student-intake policy therefore matter more to earnings than any single growth market."
       },
       {
-        "p": "Growth is in the south and east. Poland, Spain and Portugal have far fewer purpose-built beds per student than north-western Europe, and Xior's recent openings, such as Warsaw in 2025, are there. These markets bring higher growth but also currency risk in Poland and less market depth if assets must be sold."
+        "p": "Growth is in the south and east. Poland, Spain and Portugal have far fewer purpose-built beds per student than north-western Europe; Warsaw's newest residence was fully let in its first full season. They bring higher yields, up to 8.96% in Poland against 5.93% in the Netherlands at 30 June 2026, but also currency risk in Poland and less depth if assets must be sold."
       },
       {
-        "p": "The 2022 Basecamp portfolio added Poland, Germany, Denmark and Sweden. Germany and Sweden are small positions of one or two cities, and are the kind of assets a company can sell when it needs to reduce debt."
+        "p": "The 2022 Basecamp portfolio added Poland, Germany, Denmark and Sweden. Germany and Sweden are 2% of value each, the kind of small positions a company can sell to reduce debt."
       }
     ]
   },
   "glossary": {
     "title": "A cheat sheet for the generalist",
-    "intro": "Student housing companies are judged on a handful of property metrics that differ from those used for industrial or consumer companies. The table explains the main ones, why they matter and where Xior stands.",
+    "intro": "Student housing companies are judged on a handful of property metrics that differ from those used for industrial or consumer companies. The table explains the main ones, why they matter and where Xior stands, with the date of each figure.",
     "rows": [
       [
         "Occupancy",
@@ -328,19 +412,19 @@
         "Like-for-like rental growth",
         "Rent growth on the same buildings, excluding purchases and sales.",
         "Measures pricing power; the test is whether it beats inflation.",
-        "+4.62% year on year; at least 4.4% guided for 2026"
+        "+4.62% year on year to 30 Sept 2026; at least 4.4% guided for 2026"
       ],
       [
         "EPRA earnings per share",
         "Recurring profit: rents less costs, interest and tax, excluding property revaluations and hedging gains or losses.",
         "The relevant earnings figure for a property company; reported net profit swings with valuations.",
-        "EUR 2.30 guided for 2026, EUR 2.40 for 2027"
+        "EUR 2.30 guided for 2026 (confirmed 23 Oct 2026); EUR 2.40 for 2027 (6 Aug 2026)"
       ],
       [
         "Payout ratio and dividend yield",
         "Share of EPRA earnings paid as dividend; dividend divided by the share price.",
         "Belgian REITs must pay out most of their earnings, so the dividend is the main return. A payout near 100% leaves no cushion.",
-        "80% payout; EUR 1.84 per share, 7.2% yield"
+        "80% payout; EUR 1.84 guided for 2026; 7.2% yield at 27 Nov 2026 close"
       ],
       [
         "EPRA NTA per share",
@@ -352,49 +436,55 @@
         "Premium or discount to NTA",
         "Share price against NTA per share.",
         "The market's view of the valuations, the debt and the growth. A deep discount makes new shares costly to issue.",
-        "-34%"
+        "-34% (27 Nov 2026 close against 30 Sept 2026 NTA)"
       ],
       [
         "Valuation yield",
         "Annual rent divided by the property's value, as used by valuers.",
         "Small changes move values a lot: on a 5% yield, a rise of 0.25 point cuts values by about 5%.",
-        "Values +0.95% in 2026 to Sept"
+        "5.0% (Denmark) to 9.0% (Poland) at 30 June 2026; values +0.95% in 2026 to 30 Sept"
       ],
       [
         "Loan-to-value (LTV)",
         "Net debt divided by the value of the properties.",
         "The key balance-sheet risk: the same debt on lower values gives a higher LTV.",
-        "51.31%; target below 50%"
+        "51.31% at 30 Sept 2026; target below 50% by 31 Dec 2026"
       ],
       [
         "Debt ratio",
         "Belgian legal measure of debt to total assets for REITs.",
         "The legal ceiling is 65%; banks and investors want a wide margin below it.",
-        "51.42%"
+        "51.42% at 30 Sept 2026"
       ],
       [
         "Cost of debt and hedge ratio",
         "Average interest rate paid; share of debt fixed or swapped, and for how long.",
         "Shows how quickly higher market rates feed into earnings.",
-        "3.05%; 89% hedged for 4.6 years (Q1 2026)"
+        "3.19% in Q3 2026; 90% hedged for 4.3 years at 30 Sept 2026"
+      ],
+      [
+        "Interest cover and net debt / EBITDA",
+        "Operating profit divided by interest; years of operating profit needed to repay net debt.",
+        "Two measures banks and rating agencies watch alongside the LTV.",
+        "3.10x and 11.8x at 30 Sept 2026"
       ],
       [
         "Provision rate",
         "Purpose-built beds as a share of full-time students in a city or country.",
         "A low rate signals room for new supply, and a shortage that supports rents.",
-        "Low on the continent against the UK"
+        "Market measure: low on the continent against the UK"
       ],
       [
         "Development pipeline",
         "Projects under construction or committed.",
         "Adds future rent, but must be paid for with debt, equity or disposals.",
-        "EUR 171m active"
+        "About 1,100 units, EUR 171m, EUR 5m left to spend at 30 Sept 2026"
       ],
       [
         "Market value and liquidity",
         "Share price times shares; value of shares traded each day.",
         "Small, thinly traded stocks are harder to buy or sell in size, and can be left out by large funds.",
-        "About EUR 1.2bn; about EUR 1.4m a day"
+        "About EUR 1.2bn at 27 Nov 2026; about EUR 1.4m a day, 3-month average"
       ]
     ]
   }
