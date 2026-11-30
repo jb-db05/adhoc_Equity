@@ -1,11 +1,11 @@
 {
-  "date": "27 November 2026",
+  "date": "30 November 2026",
   "label": "Ad-hoc opinion · Real estate",
-  "footer": "Syz Research · Ad-hoc opinion · 27 November 2026",
+  "footer": "Syz Research · Ad-hoc opinion · 30 November 2026",
   "cover": {
     "headline": "Xior: full buildings, a heavy balance sheet",
-    "sub1": "27 November 2026 · Syz Research",
-    "notice": "Prices are as of the close on 26 November 2026. Company figures come from the nine-month results published on 23 October 2026, the half-year results of 6 August 2026 and, for the split by country, the nine-month 2025 presentation. Yields, multiples, market value and the discount to net asset value are Syz calculations. This note is not a recommendation for any individual investor.",
+    "sub1": "30 November 2026 · Syz Research",
+    "notice": "Prices are as of the close on 27 November 2026. Company figures come from the nine-month results published on 23 October 2026, the half-year results of 6 August 2026 and, for the split by country, the nine-month 2025 presentation. Yields, multiples, market value and the discount to net asset value are Syz calculations. This note is not a recommendation for any individual investor.",
     "kpis": [
       [
         "Occupancy",
@@ -45,7 +45,7 @@
         "sub2": "The struggle is on the financing side"
       },
       {
-        "p": "Strong operations have not protected valuations or share prices. Student housing is a long-lived, low-yielding asset financed partly with debt, so it is a bet on interest rates as much as on rents. When rates rose in 2022 and 2023, valuers raised the yields they apply to rents, values fell and leverage ratios rose mechanically. Listed owners have traded well below net asset value since, which makes new shares a costly way to fund growth. Growth now has to come from rents, disposals and costs, not acquisitions."
+        "p": "Strong operations have not protected valuations or share prices. Student housing is a long-lived, low-yielding asset financed partly with debt, so it trades as a bet on interest rates as much as on rents (Chart 2). When rates rose in 2022 and 2023, valuers raised the yields they apply to rents, values fell and leverage ratios rose mechanically. Listed owners have traded well below net asset value since, which makes new shares a costly way to fund growth. Growth now has to come from rents, disposals and costs, not acquisitions."
       }
     ],
     "right": [
@@ -73,7 +73,7 @@
       [
         "Share price",
         "EUR 25.45",
-        "Close, 26 Nov 2026; -12% YTD"
+        "Close, 27 Nov 2026; -12% YTD"
       ],
       [
         "Dividend yield",
@@ -136,19 +136,20 @@
   },
   "charts": [
     {
+      "file": "chart2_rates.png",
+      "title": "XIOR: share price against the German 10-year yield",
+      "sub": "Daily close, EUR, log scale (dark line, left) and 10-year Bund yield, % (orange line, right), since 2016; lower panel: 40-day rolling correlation between the two, calculated by Bloomberg",
+      "reading": "Until 2021 the share and the Bund yield moved largely independently: the correlation averaged about zero and the share more than doubled while yields stayed near or below zero. Since 2022 the correlation has averaged -0.25 and has been negative on 84% of trading days, and on 95% in 2026: when yields rise, the share falls. The Bund yield reached 3.64% on 28 September 2026, its highest in the period shown, and the share hit its low of EUR 23.00 days later, on 2 October."
+    },
+    {
       "file": "chart1_ltv.png",
       "title": "XIOR: loan-to-value against the 50% target",
       "sub": "Loan-to-value at each reporting date, %; the dashed line marks management's ceiling, to be met by 31 December 2026"
     },
     {
-      "file": "chart2_spread.png",
-      "title": "XIOR: what the share yields against what debt costs",
-      "sub": "Dividend and EPRA earnings yields on the 26 November 2026 close and 2026 guidance, against the average cost of debt in the first quarter of 2026, %"
-    },
-    {
       "file": "chart3_liquidity.png",
       "title": "XIOR: share price and value traded each day",
-      "sub": "Daily close, EUR (line), and 20-day average of the value of shares traded, EUR m (bars), over two years to 26 November 2026"
+      "sub": "Daily close, EUR (line), and 20-day average of the value of shares traded, EUR m (bars), over two years to 27 November 2026"
     }
   ],
   "geo": {
