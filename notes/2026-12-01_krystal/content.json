@@ -8,80 +8,213 @@
   "cover": {
     "headline": "Krystal Biotech: profitable today, a pipeline on a slower clock",
     "sub1": "1 December 2026 · Syz Research",
-    "notice": "Prices are as of the close on 30 November 2026. Company figures come from the third-quarter 2026 results published on 2 November 2026, the related earnings call and the company's annual and quarterly reports. Multiples are Syz calculations from Bloomberg data. This note is not a recommendation for any individual investor.",
+    "notice": "Prices are as of the close on 30 November 2026. Company figures come from the third-quarter 2026 results published on 2 November 2026, the related earnings call and the company's annual and quarterly reports. Multiples are Syz calculations from Bloomberg data. This is not an investment recommendation.",
     "kpis": [
-      ["Q3 Vyjuvek revenue", "USD 127.3m", "+30% year on year"],
-      ["International share", "25%", "USD 32m in the quarter"],
-      ["Cash and investments", "USD 1.2bn", "30 September 2026"],
-      ["Share price", "USD 349.03", "+42% since the start of 2026"]
+      [
+        "Q3 Vyjuvek revenue",
+        "USD 127.3m",
+        "+30% year on year"
+      ],
+      [
+        "International share",
+        "25%",
+        "USD 32m in the quarter"
+      ],
+      [
+        "Cash and investments",
+        "USD 1.2bn",
+        "30 September 2026"
+      ],
+      [
+        "Share price",
+        "USD 349.03",
+        "+42% since the start of 2026"
+      ]
     ],
     "h2": "One product pays for the platform",
     "left": [
-      {"sub2": "A profitable launch, now going global"},
-      {"p": "Krystal Biotech sells Vyjuvek, the first redosable gene therapy, for dystrophic epidermolysis bullosa (DEB), a rare and severe blistering skin disease. Third-quarter revenue rose 30% to USD 127.3m, with a 94% gross margin and diluted earnings of USD 2.05 per share. Cumulative sales since the 2023 launch have passed USD 1.1bn."},
-      {"p": "Growth now comes from abroad. International revenue reached USD 32m, a quarter of the total, from launches in Germany, France and Japan. Prices are agreed in Germany and Italy, with Italy launching in early 2027; a decision in Spain is expected before year-end. In the United States, sales of about USD 95m were broadly flat on a year earlier, although reimbursement approvals keep rising, to more than 760."},
-      {"p": "Profits fund the rest. With USD 1.2bn of cash and investments, Krystal has not raised equity since 2022, and the board has authorised up to USD 400m of share buybacks over two years. Guidance for 2026 operating costs was cut to USD 155m to 165m, from USD 175m to 195m."}
+      {
+        "sub2": "A profitable launch, now going global"
+      },
+      {
+        "p": "Krystal Biotech sells Vyjuvek, the first redosable gene therapy, for dystrophic epidermolysis bullosa (DEB), a rare and severe blistering skin disease. Third-quarter revenue rose 30% to USD 127.3m, with a 94% gross margin and diluted earnings of USD 2.05 per share. Cumulative sales since the 2023 launch have passed USD 1.1bn."
+      },
+      {
+        "p": "Growth now comes from abroad. International revenue reached USD 32m, a quarter of the total, from launches in Germany, France and Japan. Prices are agreed in Germany and Italy, with Italy launching in early 2027; a decision in Spain is expected before year-end. In the United States, sales of about USD 95m were broadly flat on a year earlier, although reimbursement approvals keep rising, to more than 760."
+      },
+      {
+        "p": "Profits fund the rest. With USD 1.2bn of cash and investments, Krystal has not raised equity since 2022, and the board has authorised up to USD 400m of share buybacks over two years. Guidance for 2026 operating costs was cut to USD 155m to 165m, from USD 175m to 195m."
+      }
     ],
     "right": [
-      {"sub2": "Why the shares fell, and recovered"},
-      {"p": "The third-quarter report was well received on the numbers but not on the timetable. Slower enrollment pushed several pipeline milestones into 2027, notably the eye-drop programme KB801 in neurotrophic keratitis, where a placebo-controlled design, strict eligibility rules and an approved alternative have made patients harder to find. The shares fell 11% on the day, then recovered to USD 349.03, close to the June record of USD 378."},
-      {"p": "The pipeline uses the same HSV-1 vector as Vyjuvek. The FDA has granted platform technology designations to KB801, to KB407 in cystic fibrosis and to KB111 in Hailey-Hailey disease, which could simplify development. In Gorlin syndrome, KB113 shrank more than 80% of assessed skin cancer lesions in a first small study."},
-      {"sub2": "What this means for investors"},
-      {"p": "Krystal is a rare example of a self-funded, profitable gene-therapy company. At about 45 times expected earnings for the next twelve months, above its average of 34 times since 2025, the valuation prices in continued growth abroad and some pipeline success. Consensus earnings have risen about 23% in a year. The next twelve months bring several readouts that should show whether the platform extends beyond DEB."}
+      {
+        "sub2": "Why the shares fell, and recovered"
+      },
+      {
+        "p": "The third-quarter report was well received on the numbers but not on the timetable. Slower enrollment pushed several pipeline milestones into 2027, notably the eye-drop programme KB801 in neurotrophic keratitis, where a placebo-controlled design, strict eligibility rules and an approved alternative have made patients harder to find. The shares fell 11% on the day, then recovered to USD 349.03, close to the June record of USD 378."
+      },
+      {
+        "p": "The pipeline uses the same HSV-1 vector as Vyjuvek. The FDA has granted platform technology designations to KB801, to KB407 in cystic fibrosis and to KB111 in Hailey-Hailey disease, which could simplify development. In Gorlin syndrome, KB113 shrank more than 80% of assessed skin cancer lesions in a first small study."
+      },
+      {
+        "sub2": "What this means for investors"
+      },
+      {
+        "p": "Krystal is a rare example of a self-funded, profitable gene-therapy company. At about 45 times expected earnings for the next twelve months, above its average of 34 times since 2025, the valuation prices in continued growth abroad and some pipeline success. Consensus earnings have risen about 23% in a year. The next twelve months bring several readouts that should show whether the platform extends beyond DEB."
+      }
     ]
   },
   "fiche": {
     "headline": "Krystal Biotech, Inc. (KRYS US)",
     "subtitle": "A profitable rare-disease franchise funding a redosable gene-therapy platform",
     "kpis": [
-      ["Share price", "USD 349.03", "+42% year to date"],
-      ["Forward P/E", "45x", "Average since 2025: 34x"],
-      ["Gross margin", "94%", "Third quarter 2026"],
-      ["Cash and investments", "USD 1.2bn", "30 September 2026"]
+      [
+        "Share price",
+        "USD 349.03",
+        "+42% year to date"
+      ],
+      [
+        "Forward P/E",
+        "45x",
+        "Average since 2025: 34x"
+      ],
+      [
+        "Gross margin",
+        "94%",
+        "Third quarter 2026"
+      ],
+      [
+        "Cash and investments",
+        "USD 1.2bn",
+        "30 September 2026"
+      ]
     ],
     "tech": [
-      ["Technical trend", "Recovering"],
-      ["Support", "USD 296 / 245"],
-      ["Resistance", "USD 378"],
-      ["200-day average", "USD 312.2"]
+      [
+        "Technical trend",
+        "Recovering"
+      ],
+      [
+        "Support",
+        "USD 296 / 245"
+      ],
+      [
+        "Resistance",
+        "USD 378"
+      ],
+      [
+        "200-day average",
+        "USD 312.2"
+      ]
     ],
     "techline": "The share price is back above its 40-day (USD 319.4) and 200-day (USD 312.2) averages after the post-results drop. A close above USD 378, the June record, could confirm the uptrend; USD 296, the low after the results, then USD 245, the March low, are the levels to watch on the downside.",
     "left": [
-      {"h3": "1. What the company does"},
-      {"p": "Krystal develops gene therapies based on a modified herpes simplex virus (HSV-1) that can be applied to the skin, inhaled or given as eye drops, and repeated as needed. Its only product, Vyjuvek, treats DEB and is approved in the United States, Europe and Japan. Revenue rose about a third in 2025, to USD 389m. The pipeline covers skin, eye and lung diseases, lung cancer and aesthetics."},
-      {"h3": "2. Why it could do well"},
-      {"p": "Vyjuvek abroad: Germany's impact should show from 2027, Italy launches early in 2027 and Spain could follow, so markets outside the US should contribute more over the next two to three years. Pipeline: KB803 for eye lesions in DEB reports in the first half of 2027, with a filing possible soon after; KB407 in cystic fibrosis should show interim data and start a registrational study in 2027; KB111 and KB113 could widen the skin franchise."},
-      {"h3": "3. What sets it apart"},
-      {"p": "Redosability and simple delivery. Unlike one-off gene therapies, Krystal's treatments can be given repeatedly, at home or in a doctor's office. The company makes its own vectors in two commercial-scale plants, runs its own trials and has been profitable every year since 2023, a rarity among gene-therapy groups."}
+      {
+        "h3": "1. What the company does"
+      },
+      {
+        "p": "Krystal develops gene therapies based on a modified herpes simplex virus (HSV-1) that can be applied to the skin, inhaled or given as eye drops, and repeated as needed. Its only product, Vyjuvek, treats DEB and is approved in the United States, Europe and Japan. Revenue rose about a third in 2025, to USD 389m. The pipeline covers skin, eye and lung diseases, lung cancer and aesthetics."
+      },
+      {
+        "h3": "2. Why it could do well"
+      },
+      {
+        "p": "Vyjuvek abroad: Germany's impact should show from 2027, Italy launches early in 2027 and Spain could follow, so markets outside the US should contribute more over the next two to three years. Pipeline: KB803 for eye lesions in DEB reports in the first half of 2027, with a filing possible soon after; KB407 in cystic fibrosis should show interim data and start a registrational study in 2027; KB111 and KB113 could widen the skin franchise."
+      },
+      {
+        "h3": "3. What sets it apart"
+      },
+      {
+        "p": "Redosability and simple delivery. Unlike one-off gene therapies, Krystal's treatments can be given repeatedly, at home or in a doctor's office. The company makes its own vectors in two commercial-scale plants, runs its own trials and has been profitable every year since 2023, a rarity among gene-therapy groups."
+      }
     ],
     "right": [
-      {"h3": "4. Cheap, or priced for growth?"},
-      {"p": "Not cheap, but backed by profits. The shares trade on about 45 times consensus earnings for the next twelve months, against an average of 34 times since January 2025 and a 2026 range of 31 to 49 times. Expected earnings per share, about USD 9.19, are 23% higher than a year ago, so part of the rerating has been earned. USD 1.2bn of cash gives a cushion, and buybacks of up to USD 400m could support the shares while the pipeline matures."},
-      {"h3": "5. Main risks"},
-      {"p": "One product: Vyjuvek is the only source of revenue, and US sales have levelled off. Pipeline delays: enrollment has been slower than planned, and further slippage would push value out. Legal: since early 2025 the US Department of Justice has been looking into a sponsored genetic-testing programme and related commercial practices; the company cannot estimate any loss. Competition: new DEB treatments or gene editing could reduce the appeal of a repeat-dose therapy."},
-      {"h3": "6. What to watch next"},
-      {"p": "KB111 repeat-dose data and a pricing decision in Spain before year-end; an FDA meeting on KB111 in early 2027; KB803 results after the last patient visit in February 2027; KB407 interim data in the first half of 2027; KB801 enrollment and results in 2027; the pace of buybacks."}
+      {
+        "h3": "4. Cheap, or priced for growth?"
+      },
+      {
+        "p": "Not cheap, but backed by profits. The shares trade on about 45 times consensus earnings for the next twelve months, against an average of 34 times since January 2025 and a 2026 range of 31 to 49 times. Expected earnings per share, about USD 9.19, are 23% higher than a year ago, so part of the rerating has been earned. USD 1.2bn of cash gives a cushion, and buybacks of up to USD 400m could support the shares while the pipeline matures."
+      },
+      {
+        "h3": "5. Main risks"
+      },
+      {
+        "p": "One product: Vyjuvek is the only source of revenue, and US sales have levelled off. Pipeline delays: enrollment has been slower than planned, and further slippage would push value out. Legal: since early 2025 the US Department of Justice has been looking into a sponsored genetic-testing programme and related commercial practices; the company cannot estimate any loss. Competition: new DEB treatments or gene editing could reduce the appeal of a repeat-dose therapy."
+      },
+      {
+        "h3": "6. What to watch next"
+      },
+      {
+        "p": "KB111 repeat-dose data and a pricing decision in Spain before year-end; an FDA meeting on KB111 in early 2027; KB803 results after the last patient visit in February 2027; KB407 interim data in the first half of 2027; KB801 enrollment and results in 2027; the pace of buybacks."
+      }
     ],
     "conclusion": "Krystal combines a profitable, high-margin product with a broad platform and a strong balance sheet, which sets it apart from most gene-therapy peers. The near-term debate is about timing: US sales have levelled off, international growth is gradual and several readouts have moved into 2027. At about 45 times expected earnings, the valuation assumes these delays are a matter of timing rather than substance; the 2027 readouts will test that view."
   },
   "figures": {
     "title": "Vyjuvek revenue and milestones",
     "intro": "Vyjuvek revenue has risen every quarter since the start of 2025, with launches in Europe and Japan supplying most of the recent growth. The pipeline calendar is now concentrated in 2027.",
-    "chart": {"num": "Chart 1", "title": "KRYS: Vyjuvek revenue by quarter", "sub": "Net product revenue, USD million; the third quarter of 2026 is split between the United States and international markets", "img": "chart3_revenue.png"},
+    "chart": {
+      "num": "Chart 1",
+      "title": "KRYS: Vyjuvek revenue by quarter",
+      "sub": "Net product revenue, USD million; the third quarter of 2026 is split between the United States and international markets",
+      "img": "chart3_revenue.png"
+    },
     "t2title": "Milestones to watch",
-    "t2head": ["When", "Event", "Why it matters"],
+    "t2head": [
+      "When",
+      "Event",
+      "Why it matters"
+    ],
     "t2": [
-      ["By end-2026", "KB111 (Hailey-Hailey disease) repeat-dose data", "First test of the platform in a second skin disease"],
-      ["By end-2026", "Vyjuvek pricing decision in Spain", "Opens another large European market"],
-      ["Early 2027", "Vyjuvek launch in Italy; FDA meeting on KB111", "Pricing already agreed; path to a registrational study"],
-      ["H1 2027", "KB803 (eye lesions in DEB) results", "Registrational readout; filing could follow soon after"],
-      ["H1 2027", "KB407 (cystic fibrosis) interim data", "First proof of concept in a large lung disease"],
-      ["Mid-2027", "KB707 lung cancer cohort fully enrolled", "Shapes a registrational plan in oncology"],
-      ["2027", "KB801 (neurotrophic keratitis) enrollment and results", "Largest eye opportunity; enrollment is the key risk"]
+      [
+        "By end-2026",
+        "KB111 (Hailey-Hailey disease) repeat-dose data",
+        "First test of the platform in a second skin disease"
+      ],
+      [
+        "By end-2026",
+        "Vyjuvek pricing decision in Spain",
+        "Opens another large European market"
+      ],
+      [
+        "Early 2027",
+        "Vyjuvek launch in Italy; FDA meeting on KB111",
+        "Pricing already agreed; path to a registrational study"
+      ],
+      [
+        "H1 2027",
+        "KB803 (eye lesions in DEB) results",
+        "Registrational readout; filing could follow soon after"
+      ],
+      [
+        "H1 2027",
+        "KB407 (cystic fibrosis) interim data",
+        "First proof of concept in a large lung disease"
+      ],
+      [
+        "Mid-2027",
+        "KB707 lung cancer cohort fully enrolled",
+        "Shapes a registrational plan in oncology"
+      ],
+      [
+        "2027",
+        "KB801 (neurotrophic keratitis) enrollment and results",
+        "Largest eye opportunity; enrollment is the key risk"
+      ]
     ]
   },
   "charts": [
-    {"num": "Chart 2", "title": "KRYS: share price over two years", "sub": "Daily close with 40-day and 200-day simple moving averages, USD, to 30 November 2026; the dashed line marks the third-quarter results", "img": "chart1_price.png"},
-    {"num": "Chart 3", "title": "KRYS: forward P/E since 2025", "sub": "Price over consensus earnings for the next twelve months, with the average since January 2025", "img": "chart2_pe.png"}
+    {
+      "num": "Chart 2",
+      "title": "KRYS: share price over two years",
+      "sub": "Daily close with 40-day and 200-day simple moving averages, USD, to 30 November 2026; the dashed line marks the third-quarter results",
+      "img": "chart1_price.png"
+    },
+    {
+      "num": "Chart 3",
+      "title": "KRYS: forward P/E since 2025",
+      "sub": "Price over consensus earnings for the next twelve months, with the average since January 2025",
+      "img": "chart2_pe.png"
+    }
   ]
 }

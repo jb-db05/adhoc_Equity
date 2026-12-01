@@ -6,7 +6,7 @@
   "cover": {
     "headline": "Tesla: from carmaker to physical AI, with little room for error",
     "sub1": "1 December 2026 · Syz Research",
-    "notice": "Prices are as of the close on 30 November 2026. Company figures come from the third-quarter 2026 results published on 21 October 2026 and the related earnings call. Statements on a possible combination with SpaceX reflect what the companies have said publicly and press reports; no terms have been announced. Multiples are Syz calculations from Bloomberg data. This note is not a recommendation for any individual investor.",
+    "notice": "Prices are as of the close on 30 November 2026. Company figures come from the third-quarter 2026 results published on 21 October 2026 and the related earnings call. Statements on a possible combination with SpaceX reflect what the companies have said publicly and press reports; no terms have been announced. Multiples are Syz calculations from Bloomberg data. This is not an investment recommendation.",
     "kpis": [
       [
         "Q3 2026 revenue",
@@ -283,5 +283,7 @@
       "sub": "Price over consensus earnings for the next twelve months, with the average since January 2021",
       "img": "chart2_pe.png"
     }
-  ]
+  ],
+  "slug": "tesla",
+  "name": "Tesla"
 }
