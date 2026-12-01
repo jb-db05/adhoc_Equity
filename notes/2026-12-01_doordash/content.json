@@ -1,0 +1,72 @@
+{
+  "company": "DoorDash",
+  "date": "1 December 2026",
+  "label": "Ad-hoc opinion · Internet",
+  "footer": "Syz Research · Ad-hoc opinion · 1 December 2026",
+  "stem": "Syz_DoorDash_ad-hoc_2026-12-01",
+  "cover": {
+    "headline": "DoorDash: Instacart and the local commerce bet",
+    "sub1": "1 December 2026 · Syz Research",
+    "notice": "Prices are as of the close on 30 November 2026. Company figures come from the third-quarter 2026 results and the Instacart agreement, both published on 29 October 2026. Multiples are Syz calculations; market value and enterprise value are Bloomberg data. This note is not a recommendation for any individual investor.",
+    "kpis": [
+      ["Q3 total orders", "993m", "<span class=\"pos\">+28%</span> year on year"],
+      ["Q3 Marketplace GOV", "USD 33.9bn", "<span class=\"pos\">+36%</span>; <span class=\"pos\">+23%</span> excl. Deliveroo"],
+      ["Instacart offer", "~USD 17bn", "USD 65 a share, at least 75% cash"],
+      ["Share price", "USD 168.12", "<span class=\"neg\">−26%</span> since the start of 2026"]
+    ],
+    "h2": "Strong operations, a share price held back by the deal",
+    "left": [
+      {"sub2": "From food delivery to local commerce"},
+      {"p": "DoorDash is turning a restaurant delivery app into infrastructure for local merchants. It gathers frequent consumer demand in one app and uses a dense courier network to deliver groceries, convenience goods, alcohol and retail products at a lower cost per order. Advertising and software for merchants add higher-margin revenue on top."},
+      {"p": "The third quarter was strong. Orders rose 28% to 993 million, gross order value (Marketplace GOV) rose 36% to USD 33.9bn and revenue rose 34% to USD 4.6bn. Excluding Deliveroo, acquired a year ago, GOV and revenue both grew 23%. Adjusted EBITDA rose 41% to USD 1.06bn and GAAP net income almost doubled to USD 466m."},
+      {"p": "The same day, DoorDash agreed to buy Instacart for USD 65 a share, about USD 17bn, at least 75% in cash. The deal makes DoorDash the leader in US online grocery delivery. Management targets at least USD 500m of annual synergies, net of investment, by the third year."}
+    ],
+    "right": [
+      {"sub2": "Where the debate is now"},
+      {"p": "The shares have not followed the results. They fell about 9% between 22 and 28 October, when the talks became public, and are 26% lower than at the start of the year. On 16 November reports said that the US Justice Department would lead an antitrust review of the deal. Closing is expected in late 2027 or the first half of 2028, and DoorDash would pay Instacart USD 1.25bn if the deal is blocked."},
+      {"p": "The other debate is margins. Management keeps reinvesting profit in new categories, international markets, autonomous delivery and a global technology platform due to be completed in the first half of 2027. Instacart's integration adds a new layer of cost to that list."},
+      {"sub2": "What this means for investors"},
+      {"p": "The business is growing faster than the share price suggests. The shares trade on about 25 times expected earnings for the next twelve months, against an average of about 37 times since mid-2024, because the market is pricing regulatory and integration risk. Progress on the antitrust review, fourth-quarter results in February and the first steps on synergies are the next data points."}
+    ]
+  },
+  "fiche": {
+    "title": "DoorDash (DASH US)",
+    "subtitle": "Growth above 20% without acquisitions, a lower multiple and a long antitrust review ahead",
+    "kpis": [
+      ["Share price", "USD 168.12", "<span class=\"neg\">−40%</span> from the October 2025 high"],
+      ["Forward P/E", "24.7x", "Average since mid-2024: 37x"],
+      ["Q4 adjusted EBITDA guidance", "USD 0.9-1.1bn", "GOV of USD 35.4-36.4bn"],
+      ["Market value", "USD 73bn", "Enterprise value USD 71bn"]
+    ],
+    "tech": [
+      ["Technical trend", "Weak"],
+      ["Support", "USD 152.6 / 146.6"],
+      ["Resistance", "USD 180 / 198.6"],
+      ["200-day average", "USD 180.1"]
+    ],
+    "techline": "The shares trade below their 40-day (USD 179.2) and 200-day (USD 180.1) averages, and the shorter one is about to cross below the longer one. A close above USD 180 could signal stabilisation; USD 152.6, the low of 20 November, and USD 146.6, the March low, are the levels to watch on the downside.",
+    "left": [
+      {"h3": "1. What the company does"},
+      {"p": "DoorDash runs local delivery marketplaces: DoorDash in the United States and other markets, Wolt in Europe and Asia, and Deliveroo, bought in 2025, in the UK and Europe. It earns commissions and fees on orders, a DashPass subscription, advertising, and logistics services for merchants. Restaurants remain the core; groceries, convenience and retail are the new categories."},
+      {"h3": "2. Why it could do well"},
+      {"p": "Instacart would bring grocery scale at once, and management plans to list restaurants on Instacart and grocery stores on DoorDash. Advertising lets brands reach consumers at the point of purchase. International is gaining momentum: Deliveroo is growing orders at twice its rate of a year ago, and Wolt and Deliveroo both accelerated in the third quarter. Autonomous delivery, including DoorDash's own robot, Dot, could lower delivery costs over the long term."},
+      {"h3": "3. What sets it apart"},
+      {"p": "Scale and density. With almost one billion orders a quarter, couriers can combine more deliveries and merchants reach more customers, which attracts more merchants and lowers cost per order. Profitability is now proven: free cash flow reached USD 787m in the third quarter."}
+    ],
+    "right": [
+      {"h3": "4. Is the share cheap?"},
+      {"p": "Cheaper than it was. The shares trade on about 25 times consensus earnings for the next twelve months, against about 37 times on average since mid-2024 and more than 50 times in the summer of 2025. Consensus earnings have risen about 15% this year while the share price fell 26%. Bloomberg puts the market value at about USD 73bn and the enterprise value at about USD 71bn."},
+      {"h3": "5. Main risks"},
+      {"p": "Antitrust: a narrow definition of the market could delay or block the Instacart deal, or require remedies. Labour rules: cities such as New York set minimum pay for couriers, and DoorDash agreed in September to pay USD 131.5m to settle a New York City probe into courier pay. Reinvestment that limits margin expansion. Fees and menu prices above in-store levels, which can deter price-sensitive shoppers."},
+      {"h3": "6. What to watch next"},
+      {"p": "The form and length of the antitrust review; the Instacart shareholder vote; fourth-quarter results in February against GOV guidance of USD 35.4bn to 36.4bn; completion of the technology platform in the first half of 2027; detail on the USD 500m synergy target."}
+    ],
+    "conclusion": "DoorDash's operations are strong: orders, GOV and profits are all growing quickly, and Deliveroo is improving under its ownership. The Instacart deal adds a large grocery business, but also a long antitrust review and new integration costs, and the share price reflects that uncertainty. The shares trade below their average multiple since mid-2024. The outcome of the regulatory review and the margin path in 2027 are the key questions."
+  },
+  "charts": [
+    {"title": "DASH: share price over two years", "sub": "Daily close with 40-day and 200-day simple moving averages, USD, to 30 November 2026; dashed line: Q3 results", "img": "chart1_price.png"},
+    {"title": "DASH: forward P/E since mid-2024", "sub": "Price over consensus earnings for the next twelve months, with the average since June 2024", "img": "chart2_pe.png"},
+    {"title": "DASH: third-quarter 2026 growth", "sub": "Growth year on year, reported and excluding Deliveroo, quarter ended 30 September 2026", "img": "chart3_growth.png"}
+  ],
+  "sources": "Sources: Syz Research, Bloomberg, company data"
+}
