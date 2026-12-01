@@ -1,0 +1,169 @@
+{
+  "date": "1 December 2026",
+  "label": "Ad-hoc opinion · Cybersecurity",
+  "footer": "Syz Research · Ad-hoc opinion · 1 December 2026",
+  "stem": "Syz_Fortinet_ad-hoc_2026-12-01",
+  "cover": {
+    "headline": "Fortinet: a hardware boom, services lagging",
+    "sub1": "1 December 2026 · Syz Research",
+    "notice": "Prices are as of the close on 30 November 2026. Company figures come from the third-quarter 2026 results published on 28 October 2026. Market value and multiples are Syz calculations. This note is not a recommendation for any individual investor.",
+    "kpis": [
+      [
+        "Q3 billings",
+        "USD 2.34bn",
+        "<span class=\"pos\">+29%</span> year on year"
+      ],
+      [
+        "Q3 product revenue",
+        "USD 765m",
+        "<span class=\"pos\">+37%</span>; services <span class=\"pos\">+13%</span>"
+      ],
+      [
+        "FY2026 revenue guidance",
+        "USD 8.13-8.22bn",
+        "About +20%, raised in October"
+      ],
+      [
+        "Share price",
+        "USD 144.42",
+        "<span class=\"pos\">+82%</span> since the start of 2026"
+      ]
+    ],
+    "h2": "A quarter ahead of plan, a share price down 20%",
+    "left": [
+      {
+        "sub2": "Strong numbers, the wrong mix"
+      },
+      {
+        "p": "Fortinet's third-quarter results, published on 28 October, were ahead of expectations on the main lines. Revenue rose 20% to USD 2.08bn and billings rose 29% to USD 2.34bn. The company raised its full-year guidance for the third time this year, to revenue of USD 8.125bn to 8.215bn and billings of USD 9.57bn to 9.72bn."
+      },
+      {
+        "p": "The shares still fell 20% the next day, from USD 174.08 to USD 139.10. The reason is the mix. Product revenue, mainly firewall hardware, grew 37% to USD 765m. Service revenue, the recurring part that makes up close to two thirds of sales, grew only 13% to USD 1.31bn. Investors pay a premium for recurring revenue, and it is growing at about a third of the pace of hardware."
+      },
+      {
+        "p": "Hardware also costs margin. Gross margin fell to 79.0% from 80.8% a year earlier, and the company expects its product gross margin to decline over 2026 because of higher hardware component costs."
+      }
+    ],
+    "right": [
+      {
+        "sub2": "Where the debate is now"
+      },
+      {
+        "p": "The question is whether this year's hardware surge, which management links to data centres built for AI, industrial networks and security upgrades, turns into service revenue in the coming quarters. Each firewall sold usually comes with support and security subscriptions that are recognised over time."
+      },
+      {
+        "p": "There is a first sign of it. Deferred revenue, which records services billed but not yet recognised, grew 19% to USD 7.93bn, and its short-term part grew 14.5%, the fastest pace in five quarters. The other question is 2027: after a year of strong hardware sales, comparisons become harder from the first half of next year."
+      },
+      {
+        "sub2": "What this means for investors"
+      },
+      {
+        "p": "Even after the drop, the shares are 82% higher than at the start of the year. Earnings estimates for the next twelve months have risen by about a third over the period; the rest of the gain comes from a higher multiple. They trade on about 37 times expected earnings for the next twelve months, below their ten-year average of about 41 times. The fourth-quarter results in early February and the first outlook for 2027 are the next data points."
+      }
+    ]
+  },
+  "fiche": {
+    "title": "Fortinet (FTNT US)",
+    "subtitle": "A hardware upgrade cycle that now needs to become recurring revenue",
+    "kpis": [
+      [
+        "Share price",
+        "USD 144.42",
+        "<span class=\"pos\">+82%</span> year to date"
+      ],
+      [
+        "Forward P/E",
+        "37.3x",
+        "Ten-year average: 41x"
+      ],
+      [
+        "Q3 free cash flow",
+        "USD 865m",
+        "<span class=\"pos\">+52%</span> year on year"
+      ],
+      [
+        "Buyback capacity",
+        "~USD 2bn",
+        "After a USD 1.2bn increase"
+      ]
+    ],
+    "tech": [
+      [
+        "Technical trend",
+        "Recovering"
+      ],
+      [
+        "Support",
+        "USD 133 / 119"
+      ],
+      [
+        "Resistance",
+        "USD 153 / 174"
+      ],
+      [
+        "200-day average",
+        "USD 133.2"
+      ]
+    ],
+    "techline": "The shares fell through their 40-day average on the results, found a low of USD 118.84 on 6 November and are now back above their 200-day average (USD 133.2). A close above USD 153, the 40-day average, could confirm the recovery; USD 119 is the level to watch on the downside.",
+    "left": [
+      {
+        "h3": "1. What the company does"
+      },
+      {
+        "p": "Fortinet sells network security. Its FortiGate firewalls run on chips it designs itself (FortiASIC) and come with security subscriptions and support. Around them it offers SD-WAN, secure remote access (SASE) and security operations tools. Hardware is sold once; services are billed upfront and recognised over time. Services made up 63% of revenue in the third quarter."
+      },
+      {
+        "h3": "2. Why it could do well"
+      },
+      {
+        "p": "Management describes demand as strong, driven by data centres built for AI, security for industrial networks and customers merging networking and security on one platform. Billings guidance has been raised three times this year. Hardware sold in 2026 should feed service revenue in the years after, and deferred revenue up 19% gives some visibility. Fourth-quarter billings are guided at USD 2.775bn to 2.925bn."
+      },
+      {
+        "h3": "3. What sets it apart"
+      },
+      {
+        "p": "Its own chips give Fortinet a cost and performance edge, which makes it competitive with mid-sized companies and in industrial sites, where price matters. Margins are among the highest in the sector: a non-GAAP operating margin of 38% in the quarter and USD 2.84bn of free cash flow over the first nine months."
+      }
+    ],
+    "right": [
+      {
+        "h3": "4. Is the share cheap?"
+      },
+      {
+        "p": "Not cheap, but no longer stretched. The shares trade on about 37 times consensus earnings for the next twelve months, against more than 50 times at the October peak and about 27 times at the start of the year. Those estimates have risen by about a third since January. On guided 2026 non-GAAP EPS of USD 3.54 to 3.58 the multiple is about 40 times. On our numbers the market value is about USD 107bn."
+      },
+      {
+        "h3": "5. Main risks"
+      },
+      {
+        "p": "Slower conversion of hardware into service revenue. Harder comparisons in the first half of 2027 after a strong hardware year. Component costs that keep weighing on product margins. Competition from platform vendors in large companies and from cloud-delivered security specialists. At this multiple, any guidance disappointment can move the shares sharply, as 29 October showed."
+      },
+      {
+        "h3": "6. What to watch next"
+      },
+      {
+        "p": "Fourth-quarter results in early February 2027 against guidance of USD 2.155bn to 2.245bn in revenue; the first outlook for 2027, especially for product revenue; service revenue growth and short-term deferred revenue; the pace of share buybacks."
+      }
+    ],
+    "conclusion": "Fortinet is having a strong hardware year, and the company has raised its guidance three times. The market's concern is the quality of that growth: services, the recurring and higher-margin part of the business, grow at 13%, and hardware comparisons get harder in 2027. After the October drop the shares trade below their ten-year average multiple, with strong free cash flow that funds buybacks. The next steps depend on how quickly deferred revenue turns into service revenue."
+  },
+  "charts": [
+    {
+      "title": "FTNT: share price over two years",
+      "sub": "Daily close with 40-day and 200-day simple moving averages, USD, to 30 November 2026; dashed line: Q3 results",
+      "img": "chart1_price.png"
+    },
+    {
+      "title": "FTNT: forward P/E over ten years",
+      "sub": "Price over consensus earnings for the next twelve months, with the ten-year average",
+      "img": "chart2_pe.png"
+    },
+    {
+      "title": "FTNT: third-quarter 2026 growth by line",
+      "sub": "Growth year on year, quarter ended 30 September 2026",
+      "img": "chart3_growth.png"
+    }
+  ],
+  "sources": "Sources: Syz Research, Bloomberg, company data"
+}
