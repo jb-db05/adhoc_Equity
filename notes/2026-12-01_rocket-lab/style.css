@@ -4,7 +4,7 @@
 @page{size:794px 1123px;margin:0}
 html,body{margin:0;padding:0;background:#fff}
 .page{width:794px;height:1123px;box-sizing:border-box;padding:28px 52px 30px;display:flex;flex-direction:column;
-  background:#fff;color:var(--space);font-family:'Maison Neue',Nunito,Arial,sans-serif;font-weight:400;font-size:13px;line-height:1.5;overflow:hidden}
+  background:#fff;color:var(--space);font-family:Nunito,Arial,sans-serif;font-weight:400;font-size:13px;line-height:1.5;overflow:hidden}
 header{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
 .logo{height:46px;min-width:40px}
 .cover .logo{height:70px}
