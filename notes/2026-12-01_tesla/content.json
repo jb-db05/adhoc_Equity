@@ -35,10 +35,10 @@
         "sub2": "A core business on firmer ground"
       },
       {
-        "p": "Tesla's third quarter showed a car business back on firmer ground. Revenue was flat at USD 28.0bn, but the gross margin on cars, excluding regulatory credits, rose to 18.1% from 16.3% in the second quarter and 15.4% a year earlier, helped by a better regional mix. Deliveries reached 486,532 vehicles, 2% fewer than a year ago, and the order backlog for passenger cars is the largest in four years."
+        "p": "Tesla's third quarter showed a car business back on firmer ground. Revenue was flat at USD 28.0bn, but the gross margin on cars, excluding regulatory credits, rose to 18.1% from 16.3% in the second quarter and 15.4% a year earlier, helped by a better regional mix and one-off refunds of US import tariffs. Deliveries reached 486,532 vehicles, 2% fewer than a year ago, and the order backlog for passenger cars is the largest in four years."
       },
       {
-        "p": "Energy storage was the standout. Its gross margin jumped to 33.1%, data-centre demand lifted orders and the backlog to all-time highs, and management says Megapack capacity for 2027 is almost sold out. Services and other gross profit reached a record USD 734m."
+        "p": "Energy storage was the standout. Its gross margin jumped to 33.1%, flattered by the same tariff refunds, while data-centre demand lifted orders and the backlog to all-time highs, and management says Megapack capacity for 2027 is almost sold out. Services and other gross profit reached a record USD 734m."
       },
       {
         "p": "The cost of the transition shows lower down. Research and development spending rose 69% to USD 2.76bn, driven by AI, the Optimus robot and Cybercab, and operating income fell 56% to USD 718m, a margin of only 2.6%. Capital spending more than doubled to USD 4.73bn in the quarter, and the 2026 budget is about USD 20bn."
@@ -58,7 +58,7 @@
         "sub2": "What this means for investors"
       },
       {
-        "p": "At about 244 times expected earnings for the next twelve months, almost double the five-year average of 127 times, the share price already assumes that autonomy, robotics and a SpaceX deal largely succeed. Consensus earnings have barely moved in a year, so the 39% rise since the July low rests on these options rather than on profit upgrades. The coming months bring dated milestones that will show whether execution keeps pace."
+        "p": "At about 190 times expected earnings for the next twelve months, well above the five-year average of about 107 times, the share price already assumes that autonomy, robotics and a SpaceX deal largely succeed. Consensus earnings have barely moved in a year, so the 39% rise since the July low rests on these options rather than on profit upgrades. The coming months bring dated milestones that will show whether execution keeps pace."
       }
     ]
   },
@@ -73,8 +73,8 @@
       ],
       [
         "Forward P/E",
-        "244x",
-        "Five-year average: 127x"
+        "191x",
+        "Five-year average: 107x"
       ],
       [
         "2026 capex",
@@ -131,7 +131,7 @@
         "h3": "4. Cheap, or priced for perfection?"
       },
       {
-        "p": "Not on conventional measures. The shares trade on about 244 times consensus earnings for the next twelve months, against a five-year average of 127 times and a 2026 range of 169 to 244 times, while expected earnings per share, about USD 2.17, are where they were a year ago. Third-quarter free cash flow fell to USD 1.53bn from USD 3.99bn. Most of the value rests on businesses that do not yet produce meaningful revenue, and on the terms of a possible SpaceX deal."
+        "p": "Not on conventional measures. The shares trade on about 190 times consensus earnings for the next twelve months, against a five-year average of about 107 times and a 2026 range of 142 to 214 times, while expected earnings per share, about USD 2.17, are where they were a year ago. Third-quarter free cash flow fell to USD 1.53bn from USD 3.99bn. Most of the value rests on businesses that do not yet produce meaningful revenue, and on the terms of a possible SpaceX deal."
       },
       {
         "h3": "5. Main risks"
@@ -146,129 +146,7 @@
         "p": "Merger terms, if any, from the special committees; the EU vote on FSD (Supervised) in December; first Cybercab deliveries to customers; fourth-quarter results in January; Terafab commissioning in the first half of 2027; customer cars in the Robotaxi fleet around the second quarter of 2027."
       }
     ],
-    "conclusion": "Tesla's core is in better shape than a year ago: car margins have recovered, energy storage earns a gross margin above 30% and the balance sheet holds USD 45bn of cash and investments. The share price, however, reflects a much larger company built on autonomy, robots, chips and possibly SpaceX. That spending weighs on earnings and cash flow, and a multiple of about 244 times leaves little room for delays."
-  },
-  "figures": {
-    "title": "Key figures and milestones",
-    "intro": "The third quarter shows the trade-off at the heart of the story: margins in cars and energy improved, while spending on AI, robots and chips cut operating income by more than half and free cash flow by almost two thirds.",
-    "t1title": "Third quarter 2026 at a glance",
-    "t1head": [
-      "",
-      "Q3 2025",
-      "Q3 2026",
-      "Change"
-    ],
-    "t1": [
-      [
-        "Revenue (USD bn)",
-        "28.1",
-        "28.0",
-        "0%"
-      ],
-      [
-        "Gross margin",
-        "18.0%",
-        "19.6%",
-        "+1.6 pts"
-      ],
-      [
-        "Car gross margin excl. credits",
-        "15.4%",
-        "18.1%",
-        "+2.7 pts"
-      ],
-      [
-        "Energy revenue (USD bn)",
-        "3.42",
-        "2.88",
-        "-16%"
-      ],
-      [
-        "Energy gross margin",
-        "31.3%",
-        "33.1%",
-        "+1.8 pts"
-      ],
-      [
-        "Research and development (USD bn)",
-        "1.63",
-        "2.76",
-        "+69%"
-      ],
-      [
-        "Operating income (USD bn)",
-        "1.62",
-        "0.72",
-        "-56%"
-      ],
-      [
-        "Capital spending (USD bn)",
-        "2.25",
-        "4.73",
-        "+110%"
-      ],
-      [
-        "Free cash flow (USD bn)",
-        "3.99",
-        "1.53",
-        "-62%"
-      ],
-      [
-        "Vehicle deliveries",
-        "497,099",
-        "486,532",
-        "-2%"
-      ],
-      [
-        "Energy storage deployed (GWh)",
-        "12.5",
-        "13.7",
-        "+10%"
-      ]
-    ],
-    "t2title": "Milestones to watch",
-    "t2head": [
-      "When",
-      "Event",
-      "Why it matters"
-    ],
-    "t2": [
-      [
-        "3 December 2026",
-        "Annual shareholder meeting",
-        "Board elections ahead of a possible SpaceX vote"
-      ],
-      [
-        "December 2026",
-        "EU committee vote on FSD (Supervised)",
-        "Would extend FSD beyond the nine EU countries with national approval"
-      ],
-      [
-        "Around year-end",
-        "Possible SpaceX merger agreement (press reports)",
-        "All-stock terms; needs a majority of all Tesla shares"
-      ],
-      [
-        "By end-2026",
-        "First Cybercab deliveries to customers",
-        "First sale of a car built only for autonomy"
-      ],
-      [
-        "January 2027",
-        "Fourth-quarter results",
-        "Margins, 2027 capex plan, Robotaxi progress"
-      ],
-      [
-        "H1 2027",
-        "Terafab equipment commissioning",
-        "Captive supply of AI chips; first test chip around mid-2027"
-      ],
-      [
-        "Around Q2 2027",
-        "Customer cars join the Robotaxi fleet",
-        "Robotaxi revenue expected to become noticeable"
-      ]
-    ]
+    "conclusion": "Tesla's core is in better shape than a year ago: car margins have recovered, energy storage earns a gross margin above 30% and the balance sheet holds USD 45bn of cash and investments. The share price, however, reflects a much larger company built on autonomy, robots, chips and possibly SpaceX. That spending weighs on earnings and cash flow, and a multiple of about 190 times leaves little room for delays."
   },
   "charts": [
     {

@@ -51,7 +51,7 @@
         "sub2": "Overhangs removed, deals accelerated"
       },
       {
-        "p": "Two worries have eased. On 1 October McKesson signed an agreement in principle to extend its distribution contract with CVS Health to June 2032, and management currently expects no material impact from changes to the 340B drug-discount programme. It also expects price negotiations under the Inflation Reduction Act to weigh more on revenue than on profit, because most manufacturer contracts are fee-based."
+        "p": "The main customer worry has eased. On 1 October McKesson signed an agreement in principle to extend its distribution contract with CVS Health to June 2032. Management expects drug-price negotiations under the Inflation Reduction Act to weigh more on revenue than on profit, because most manufacturer contracts are fee-based. The 340B drug-discount programme is an open question: a rebate model could start in January 2027, and management says its effect is hard to judge yet."
       },
       {
         "p": "Deal-making has picked up. In early November McKesson closed the USD 2.25bn purchase of Precision Medicine Group, a clinical research and commercialisation firm, and a USD 525m controlling stake in Spectrum Vision Partners. It agreed to buy 49% of Option Care Health, the largest independent home-infusion provider, for about USD 1.4bn. Medical-Surgical is being prepared for separation under the name Wellverse."
@@ -149,99 +149,6 @@
       }
     ],
     "conclusion": "McKesson has turned a low-margin distribution business into a platform for specialty care, and it keeps delivering: adjusted earnings per share are guided up 17% to 19% this year, helped by buybacks and acquisitions, and the CVS extension has removed a key overhang. At about 21 times expected earnings and close to a record high, the shares already reflect much of this; further gains would rely on continued upgrades, and drug-pricing policy remains the main external risk."
-  },
-  "figures": {
-    "title": "Segments and milestones",
-    "intro": "Every segment grew revenue in the quarter, but profit growth came mainly from specialty distribution and technology services. Medical-Surgical, which is being prepared for separation, was the only segment to lose ground.",
-    "t1title": "Fiscal second quarter 2027 by segment",
-    "t1head": [
-      "",
-      "Revenue (USD bn)",
-      "Growth",
-      "Adj. op. profit (USD m)",
-      "Growth",
-      "FY2027 profit guidance"
-    ],
-    "t1": [
-      [
-        "North American Pharmaceutical",
-        "91.4",
-        "+6%",
-        "1,000",
-        "+22%",
-        "+14% to +18%"
-      ],
-      [
-        "Oncology & Multispecialty",
-        "15.0",
-        "+24%",
-        "427",
-        "+8%",
-        "+18% to +22%"
-      ],
-      [
-        "Prescription Technology Solutions",
-        "1.5",
-        "+10%",
-        "307",
-        "+18%",
-        "+11% to +15%"
-      ],
-      [
-        "Medical-Surgical Solutions",
-        "3.1",
-        "+5%",
-        "225",
-        "-10%",
-        "-4% to flat"
-      ],
-      [
-        "Group",
-        "111.0",
-        "+8%",
-        "",
-        "",
-        "EPS +17% to +19%"
-      ]
-    ],
-    "t2title": "Milestones to watch",
-    "t2head": [
-      "When",
-      "Event",
-      "Why it matters"
-    ],
-    "t2": [
-      [
-        "Under way",
-        "Integration of Precision Medicine Group",
-        "USD 0.10-0.20 of EPS in FY2027, USD 1.60-1.80 by year three"
-      ],
-      [
-        "Early 2027",
-        "Fiscal third-quarter results",
-        "Tests the raised guidance and deal contributions"
-      ],
-      [
-        "H1 2027",
-        "Closing of the 49% Option Care Health stake",
-        "Adds home infusion; not in current guidance"
-      ],
-      [
-        "To be set",
-        "Final CVS agreement; Wellverse separation",
-        "Locks in the largest account; focuses the group"
-      ],
-      [
-        "May 2027",
-        "Fiscal 2027 results and fiscal 2028 guidance",
-        "Next step for the 13-16% long-term EPS target"
-      ],
-      [
-        "2028",
-        "Medicare Part B drug-price negotiations take effect",
-        "Main policy risk for specialty revenue"
-      ]
-    ]
   },
   "charts": [
     {
