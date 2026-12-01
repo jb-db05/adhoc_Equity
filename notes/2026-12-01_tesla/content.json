@@ -1,0 +1,287 @@
+{
+  "date": "1 December 2026",
+  "label": "Ad-hoc opinion · Automotive and AI",
+  "footer": "Syz Research · Ad-hoc opinion · 1 December 2026",
+  "sources": "Sources: Syz Research, Bloomberg, company data",
+  "cover": {
+    "headline": "Tesla: from carmaker to physical AI, with little room for error",
+    "sub1": "1 December 2026 · Syz Research",
+    "notice": "Prices are as of the close on 30 November 2026. Company figures come from the third-quarter 2026 results published on 21 October 2026 and the related earnings call. Statements on a possible combination with SpaceX reflect what the companies have said publicly and press reports; no terms have been announced. Multiples are Syz calculations from Bloomberg data. This note is not a recommendation for any individual investor.",
+    "kpis": [
+      [
+        "Q3 2026 revenue",
+        "USD 28.0bn",
+        "Flat year on year"
+      ],
+      [
+        "Car gross margin",
+        "18.1%",
+        "Excl. credits, vs. 16.3% in Q2"
+      ],
+      [
+        "Energy gross margin",
+        "33.1%",
+        "vs. 20.4% in Q2"
+      ],
+      [
+        "Share price",
+        "USD 413.73",
+        "-8% since the start of 2026"
+      ]
+    ],
+    "h2": "A profitable core paying for a costly transition",
+    "left": [
+      {
+        "sub2": "A core business on firmer ground"
+      },
+      {
+        "p": "Tesla's third quarter showed a car business back on firmer ground. Revenue was flat at USD 28.0bn, but the gross margin on cars, excluding regulatory credits, rose to 18.1% from 16.3% in the second quarter and 15.4% a year earlier, helped by a better regional mix. Deliveries reached 486,532 vehicles, 2% fewer than a year ago, and the order backlog for passenger cars is the largest in four years."
+      },
+      {
+        "p": "Energy storage was the standout. Its gross margin jumped to 33.1%, data-centre demand lifted orders and the backlog to all-time highs, and management says Megapack capacity for 2027 is almost sold out. Services and other gross profit reached a record USD 734m."
+      },
+      {
+        "p": "The cost of the transition shows lower down. Research and development spending rose 69% to USD 2.76bn, driven by AI, the Optimus robot and Cybercab, and operating income fell 56% to USD 718m, a margin of only 2.6%. Capital spending more than doubled to USD 4.73bn in the quarter, and the 2026 budget is about USD 20bn."
+      }
+    ],
+    "right": [
+      {
+        "sub2": "Where the debate is now"
+      },
+      {
+        "p": "The market no longer values Tesla mainly as a carmaker. The case rests on three newer businesses: Robotaxi and Cybercab, the Optimus humanoid robot, and in-house AI chips from the planned Terafab plant. Cumulative unsupervised Robotaxi miles grew eightfold in the quarter to nearly two million, and Optimus production has started on high-volume lines in Fremont."
+      },
+      {
+        "p": "A possible combination with SpaceX adds a further layer. Both companies have formed special committees of independent directors to study an all-stock merger, and press reports put the combined value at up to about USD 3.5tn, with an agreement possible around the turn of the year. No terms have been agreed, and on Tesla's side approval would need a majority of all outstanding shares."
+      },
+      {
+        "sub2": "What this means for investors"
+      },
+      {
+        "p": "At about 244 times expected earnings for the next twelve months, almost double the five-year average of 127 times, the share price already assumes that autonomy, robotics and a SpaceX deal largely succeed. Consensus earnings have barely moved in a year, so the 39% rise since the July low rests on these options rather than on profit upgrades. The coming months bring dated milestones that will show whether execution keeps pace."
+      }
+    ]
+  },
+  "fiche": {
+    "headline": "Tesla, Inc. (TSLA US)",
+    "subtitle": "A profitable car and energy business funding a large bet on autonomy and robots",
+    "kpis": [
+      [
+        "Share price",
+        "USD 413.73",
+        "-8% year to date"
+      ],
+      [
+        "Forward P/E",
+        "244x",
+        "Five-year average: 127x"
+      ],
+      [
+        "2026 capex",
+        "~USD 20bn",
+        "Guidance, revised in October"
+      ],
+      [
+        "Cash and investments",
+        "USD 45.4bn",
+        "30 September 2026"
+      ]
+    ],
+    "tech": [
+      [
+        "Technical trend",
+        "Range-bound"
+      ],
+      [
+        "Support",
+        "USD 344 / 298"
+      ],
+      [
+        "Resistance",
+        "USD 452 / 490"
+      ],
+      [
+        "200-day average",
+        "USD 381.0"
+      ]
+    ],
+    "techline": "The share price is back above its 40-day (USD 381.7) and 200-day (USD 381.0) averages. A close above USD 452, the January high, could confirm the improvement; USD 344, the November lows, then USD 298 are the levels to watch on the downside.",
+    "left": [
+      {
+        "h3": "1. What the company does"
+      },
+      {
+        "p": "Tesla builds electric cars (Model 3 and Model Y make up 98% of deliveries), the Cybercab robotaxi and the Semi truck, and sells Megapack and Powerwall batteries. Recurring revenue comes from FSD driver-assistance software (1.7 million paying customers), Superchargers and services. Revenue over the last twelve months is just over USD 100bn."
+      },
+      {
+        "h3": "2. Why it could do well"
+      },
+      {
+        "p": "Autonomy: Cybercab rides began in Austin on 3 September, first customer deliveries are targeted by the end of 2026, and Robotaxi revenue should become noticeable from the second quarter of 2027, when customer-owned cars could start joining the fleet. Robots: Optimus is coming off high-volume lines in Fremont, a site meant to scale towards one million robots a year. Energy: data-centre demand and the new 50 GWh Megafactory in Texas support growth."
+      },
+      {
+        "h3": "3. What sets it apart"
+      },
+      {
+        "p": "Vertical integration. Tesla designs its own AI chips and software, learns from billions of FSD miles and plans about 400 MW of AI training compute by the end of 2026. The same driving software runs in Cybercab and Model Y, and the V15 release is meant to bring it to customers' cars. The Terafab chip plant in Austin should start commissioning equipment in the first half of 2027."
+      }
+    ],
+    "right": [
+      {
+        "h3": "4. Cheap, or priced for perfection?"
+      },
+      {
+        "p": "Not on conventional measures. The shares trade on about 244 times consensus earnings for the next twelve months, against a five-year average of 127 times and a 2026 range of 169 to 244 times, while expected earnings per share, about USD 2.17, are where they were a year ago. Third-quarter free cash flow fell to USD 1.53bn from USD 3.99bn. Most of the value rests on businesses that do not yet produce meaningful revenue, and on the terms of a possible SpaceX deal."
+      },
+      {
+        "h3": "5. Main risks"
+      },
+      {
+        "p": "Spending: about USD 20bn of capex this year and tens of billions for Terafab through early 2028 could keep free cash flow near zero until new products sell in volume; up to USD 30bn of borrowing capacity is in place. China: about a fifth of revenue, which could complicate a merger with SpaceX, a US defence contractor, and might require ring-fencing the Chinese business. Competition: price cuts by Chinese carmakers such as BYD and new humanoid-robot rivals. Regulation: Robotaxi runs under federal scrutiny; EU-wide FSD approval is pending."
+      },
+      {
+        "h3": "6. What to watch next"
+      },
+      {
+        "p": "Merger terms, if any, from the special committees; the EU vote on FSD (Supervised) in December; first Cybercab deliveries to customers; fourth-quarter results in January; Terafab commissioning in the first half of 2027; customer cars in the Robotaxi fleet around the second quarter of 2027."
+      }
+    ],
+    "conclusion": "Tesla's core is in better shape than a year ago: car margins have recovered, energy storage earns a gross margin above 30% and the balance sheet holds USD 45bn of cash and investments. The share price, however, reflects a much larger company built on autonomy, robots, chips and possibly SpaceX. That spending weighs on earnings and cash flow, and a multiple of about 244 times leaves little room for delays."
+  },
+  "figures": {
+    "title": "Key figures and milestones",
+    "intro": "The third quarter shows the trade-off at the heart of the story: margins in cars and energy improved, while spending on AI, robots and chips cut operating income by more than half and free cash flow by almost two thirds.",
+    "t1title": "Third quarter 2026 at a glance",
+    "t1head": [
+      "",
+      "Q3 2025",
+      "Q3 2026",
+      "Change"
+    ],
+    "t1": [
+      [
+        "Revenue (USD bn)",
+        "28.1",
+        "28.0",
+        "0%"
+      ],
+      [
+        "Gross margin",
+        "18.0%",
+        "19.6%",
+        "+1.6 pts"
+      ],
+      [
+        "Car gross margin excl. credits",
+        "15.4%",
+        "18.1%",
+        "+2.7 pts"
+      ],
+      [
+        "Energy revenue (USD bn)",
+        "3.42",
+        "2.88",
+        "-16%"
+      ],
+      [
+        "Energy gross margin",
+        "31.3%",
+        "33.1%",
+        "+1.8 pts"
+      ],
+      [
+        "Research and development (USD bn)",
+        "1.63",
+        "2.76",
+        "+69%"
+      ],
+      [
+        "Operating income (USD bn)",
+        "1.62",
+        "0.72",
+        "-56%"
+      ],
+      [
+        "Capital spending (USD bn)",
+        "2.25",
+        "4.73",
+        "+110%"
+      ],
+      [
+        "Free cash flow (USD bn)",
+        "3.99",
+        "1.53",
+        "-62%"
+      ],
+      [
+        "Vehicle deliveries",
+        "497,099",
+        "486,532",
+        "-2%"
+      ],
+      [
+        "Energy storage deployed (GWh)",
+        "12.5",
+        "13.7",
+        "+10%"
+      ]
+    ],
+    "t2title": "Milestones to watch",
+    "t2head": [
+      "When",
+      "Event",
+      "Why it matters"
+    ],
+    "t2": [
+      [
+        "3 December 2026",
+        "Annual shareholder meeting",
+        "Board elections ahead of a possible SpaceX vote"
+      ],
+      [
+        "December 2026",
+        "EU committee vote on FSD (Supervised)",
+        "Would extend FSD beyond the nine EU countries with national approval"
+      ],
+      [
+        "Around year-end",
+        "Possible SpaceX merger agreement (press reports)",
+        "All-stock terms; needs a majority of all Tesla shares"
+      ],
+      [
+        "By end-2026",
+        "First Cybercab deliveries to customers",
+        "First sale of a car built only for autonomy"
+      ],
+      [
+        "January 2027",
+        "Fourth-quarter results",
+        "Margins, 2027 capex plan, Robotaxi progress"
+      ],
+      [
+        "H1 2027",
+        "Terafab equipment commissioning",
+        "Captive supply of AI chips; first test chip around mid-2027"
+      ],
+      [
+        "Around Q2 2027",
+        "Customer cars join the Robotaxi fleet",
+        "Robotaxi revenue expected to become noticeable"
+      ]
+    ]
+  },
+  "charts": [
+    {
+      "num": "Chart 1",
+      "title": "TSLA: share price over two years",
+      "sub": "Daily close with 40-day and 200-day simple moving averages, USD, to 30 November 2026; the dashed line marks the third-quarter results",
+      "img": "chart1_price.png"
+    },
+    {
+      "num": "Chart 2",
+      "title": "TSLA: forward P/E since 2021",
+      "sub": "Price over consensus earnings for the next twelve months, with the average since January 2021",
+      "img": "chart2_pe.png"
+    }
+  ]
+}
