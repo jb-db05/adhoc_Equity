@@ -71,14 +71,15 @@ Background is always white.
 
 ### Typography
 
-- Primary font is **Maison Neue** (Bold and Light). Use it when it is installed (PowerPoint, InDesign). For HTML and web output use the web-safe family **Nunito** (Google Fonts), Bold for emphasis and Light or Regular for text.
+- **Ad-hoc opinions always use Nunito** (Google Fonts) in every file, the PDF and the PowerPoint alike: Bold or ExtraBold for emphasis, Light or Regular for text. Never set Maison Neue in an ad-hoc opinion, even where it is installed, so the PDF and the PowerPoint look the same everywhere.
+- For other note types, the guideline font is **Maison Neue** (Bold and Light) where it is installed (PowerPoint, InDesign), with Nunito for HTML and web output.
 - Hierarchy (from the guidelines, scaled for A4):
   - **Section label:** Light, Blueberry Blue, uppercase, wide tracking (letter-spacing about 0.4em), 9 to 10 px. Example: "EARNINGS UPDATE · INDUSTRIALS".
   - **Headline:** Bold, sentence case, filled with the orange gradient, 26 to 30 px.
   - **Subhead 1:** Light, Space Blue, sentence case, 15 to 17 px (date line, intro lines).
   - **Subhead 2:** Bold, Tiger Orange, sentence case, 13 to 14 px (in-page headings such as "What would strengthen our view").
   - **Section headings in the body** (e.g. "Key takeaways", "Base case and implications"): Bold, Space Blue, 16 to 18 px.
-  - **Paragraph:** Nunito 400 (or Maison Neue Light), Space Blue, 12.5 to 13.5 px, line-height 1.5, justified.
+  - **Paragraph:** Nunito 400, Space Blue, 12.5 to 13.5 px, line-height 1.5, justified.
 - Footer: 10.5 px, Space Blue, "Syz Research · <Note type> · DD Month YYYY" left, "n / N" right.
 
 ### Logo
@@ -149,7 +150,7 @@ fig.savefig('chart.png', facecolor='white')
 :root{--space:#202945;--blueberry:#4B5F80;--tiger:#FF6C0E;--mango:#FFA400;--gold:#FFC545;--mint:#3BAF90;--line:#D9D9D9;
   --grad-orange:linear-gradient(90deg,#FF6C0E 0%,#FFA400 50%,#FFC545 100%)}
 .page{width:794px;height:1123px;box-sizing:border-box;padding:28px 52px 30px;display:flex;flex-direction:column;
-  background:#fff;color:var(--space);font-family:'Maison Neue',Nunito,Arial,sans-serif;font-weight:400;font-size:13px;line-height:1.5;overflow:hidden}
+  background:#fff;color:var(--space);font-family:Nunito,Arial,sans-serif;font-weight:400;font-size:13px;line-height:1.5;overflow:hidden}
 header{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
 .logo{height:46px;min-width:40px}
 .bar{align-self:stretch;height:4px;background:var(--grad-orange)}
@@ -179,7 +180,7 @@ The .pptx is a deliverable in its own right, so the author can edit it, not a se
 
 - **Slide size A4 portrait** (210 x 297 mm), one slide per PDF page, in the same order.
 - **Native, editable objects:** text in text boxes, KPI rows and boxes as rounded rectangles (white fill, Space Blue 1.5 pt frame, no shadow), tables as native tables styled as in section 4. Charts are the same PNG files used in the PDF, inserted as pictures.
-- **Font:** Maison Neue, the guideline font for PowerPoint. Sizes are the CSS pixel sizes x 0.75 in points (13 px body becomes about 10 pt, 28 px headline about 21 pt).
+- **Font:** Nunito for ad-hoc opinions, the same font as the PDF (Maison Neue only for other note types). Sizes are the CSS pixel sizes x 0.75 in points (13 px body becomes about 10 pt, 28 px headline about 21 pt). Nunito is free from Google Fonts; anyone editing the .pptx needs it installed, otherwise PowerPoint substitutes another font and the layout can shift.
 - **Header and footer** as in the PDF: logo top right, orange gradient bar (shape with a gradient fill), footer text and "n / N" page number on every slide.
 - **Headline in solid Tiger Orange**: gradient-filled text is not reliable in PowerPoint.
 - Two columns are two separate text boxes, never one box with columns.
@@ -198,7 +199,7 @@ s = prs.slides.add_slide(prs.slide_layouts[6])  # blank layout
 def text(x, y, w, h, txt, size, color=SPACE, bold=False, align=None):
     tf = s.shapes.add_textbox(x, y, w, h).text_frame; tf.word_wrap = True
     p = tf.paragraphs[0]; r = p.add_run(); r.text = txt
-    r.font.name, r.font.size, r.font.bold, r.font.color.rgb = 'Maison Neue', Pt(size), bold, color
+    r.font.name, r.font.size, r.font.bold, r.font.color.rgb = 'Nunito', Pt(size), bold, color
     if align: p.alignment = align
 
 s.shapes.add_picture('syz-logo.png', Mm(170), Mm(8), height=Mm(12))
