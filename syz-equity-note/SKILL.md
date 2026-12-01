@@ -34,7 +34,7 @@ Use this skill whenever a Syz equity note is requested: an ad-hoc opinion on a s
 A4 pages of 794 x 1123 px (CSS), one HTML file per page, exported to PDF. Keep margins wide and use boxes and lines to separate sections and give the reader breathing room.
 
 **Ad-hoc opinion / review of positions**
-1. Cover: section label, headline, date line, important notice, sector section in two columns ending with "What this means for investors".
+1. Cover: section label, headline, date line, important notice, sector section in two columns ending with "What this means for investors". The important notice gives the price date and the source of the company figures, and always ends with the sentence "This is not an investment recommendation." (never "This note is not a recommendation for any individual investor").
 2. Possible strategies (reviews only): intro stating the absence or presence of catalysts, two or three strategy cards, and an "In every case" box.
 3. One fiche per company: name and ticker, one-line orange subtitle, four KPI tiles, optional technical box, two columns with numbered sections (1. What the company does, 2. Why it could do well, 3. What sets it apart, 4. Is the share cheap? or Cheap, or a value trap?, 5. Main risks, 6. What to watch next) and a Conclusion block.
 4. Charts page (optional): one or two charts with a caption and "Sources: Syz Research, Bloomberg, company data".
