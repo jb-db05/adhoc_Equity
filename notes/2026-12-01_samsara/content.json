@@ -1,0 +1,170 @@
+{
+  "company": "Samsara",
+  "date": "1 December 2026",
+  "label": "Ad-hoc opinion · Software",
+  "footer": "Syz Research · Ad-hoc opinion · 1 December 2026",
+  "stem": "Syz_Samsara_ad-hoc_2026-12-01",
+  "cover": {
+    "headline": "Samsara: a platform for the physical economy",
+    "sub1": "1 December 2026 · Syz Research",
+    "notice": "Prices are as of the close on 30 November 2026. Company figures come from the second-quarter fiscal 2027 results published on 3 September 2026; Samsara's fiscal year ends in late January. Multiples are Syz calculations. This note is not a recommendation for any individual investor.",
+    "kpis": [
+      [
+        "Annual recurring revenue",
+        "USD 2.12bn",
+        "<span class=\"pos\">+30%</span> year on year"
+      ],
+      [
+        "Net new ARR",
+        "USD 134m",
+        "<span class=\"pos\">+28%</span>, second quarter"
+      ],
+      [
+        "Customers above USD 100k",
+        "3,605",
+        "Record <span class=\"pos\">+242</span> in the quarter"
+      ],
+      [
+        "Share price",
+        "USD 40.48",
+        "<span class=\"pos\">+14%</span> since the start of 2026"
+      ]
+    ],
+    "h2": "From telematics to a physical AI platform",
+    "left": [
+      {
+        "sub2": "A data flywheel for the physical economy"
+      },
+      {
+        "p": "Samsara started in vehicle telematics and is turning into a system of record for physical operations: trucks, machines, sites and the people who run them. Its customers work in construction, transport and logistics, energy, utilities and the public sector, industries that the company estimates at about 40% of global GDP and that are early in their digital transformation."
+      },
+      {
+        "p": "The investment case rests on a flywheel. Samsara's connected devices collect data from vehicles and equipment; that data feeds AI tools that cut accidents, fuel use and downtime; the savings encourage customers to add products and standardise on one platform, which brings in more data. The goal is to move customers from reacting to problems to preventing them automatically."
+      },
+      {
+        "p": "The numbers support the story. In the quarter to early August, revenue rose 30% to USD 508m, annual recurring revenue (ARR) rose 30% to USD 2.12bn and net new ARR grew 28%. Samsara reported its fourth consecutive quarter of GAAP profit."
+      }
+    ],
+    "right": [
+      {
+        "sub2": "Where the debate is now"
+      },
+      {
+        "p": "Growth is coming increasingly from large customers. Those paying more than USD 100,000 a year now account for USD 1.3bn of ARR, up 38%, and ARR from customers above USD 1m grew more than 50% for a third quarter in a row. New AI agents, products beyond the vehicle and expansion outside the United States add further levers."
+      },
+      {
+        "p": "The debate is about price and cash. The shares trade on about 45 times expected earnings for the next twelve months, which leaves little room for a disappointing quarter. And management expects its free cash flow margin this year to be about one point lower than last year, because it is buying devices and inventory ahead of demand."
+      },
+      {
+        "sub2": "What this means for investors"
+      },
+      {
+        "p": "Samsara combines growth near 30% with improving profitability, and the multiple has already come down a long way: consensus earnings have risen by about half this year while the share price rose 14%. The third-quarter results on 3 December are the next test of whether ARR growth near 30% can hold and whether the cash flow pressure is temporary."
+      }
+    ]
+  },
+  "fiche": {
+    "title": "Samsara (IOT US)",
+    "subtitle": "Durable growth near 30%, a premium multiple and a results test on 3 December",
+    "kpis": [
+      [
+        "Share price",
+        "USD 40.48",
+        "<span class=\"neg\">−34%</span> from the February 2025 high"
+      ],
+      [
+        "Forward P/E",
+        "45.5x",
+        "About 200x in early 2025"
+      ],
+      [
+        "FY2027 revenue guidance",
+        "USD 2.04-2.05bn",
+        "<span class=\"pos\">+26%</span>, raised in September"
+      ],
+      [
+        "Q2 free cash flow margin",
+        "13%",
+        "11% a year earlier"
+      ]
+    ],
+    "tech": [
+      [
+        "Technical trend",
+        "Consolidating"
+      ],
+      [
+        "Support",
+        "USD 37.5 / 35.4"
+      ],
+      [
+        "Resistance",
+        "USD 41.3 / 44.9"
+      ],
+      [
+        "200-day average",
+        "USD 35.4"
+      ]
+    ],
+    "techline": "The shares have moved sideways between USD 37 and USD 45 since the second-quarter results. They sit just below their 40-day average (USD 41.3) and well above a rising 200-day average (USD 35.4). A close above USD 44.9, the October high, could confirm a new leg up; USD 35.4 is the level to watch on the downside.",
+    "left": [
+      {
+        "h3": "1. What the company does"
+      },
+      {
+        "p": "Samsara sells a cloud platform for physical operations, the Connected Operations Cloud. Cameras, vehicle gateways and sensors feed one system that covers video safety, fleet telematics, equipment monitoring, maintenance, compliance and workflows. Customers pay subscriptions, so nearly all revenue is recurring."
+      },
+      {
+        "h3": "2. Why it could do well"
+      },
+      {
+        "p": "Large customers are standardising on several products: in the second quarter Samsara signed nine deals worth more than USD 1m of new annual contract value. AI is the next lever: AI feature adoption rose more than fourfold in two months, and more than 1,000 customers have used its AI agents. Emerging products such as asset tags brought more than 20% of net new contract value for a third quarter in a row, and 18% came from outside the United States, a joint record."
+      },
+      {
+        "h3": "3. What sets it apart"
+      },
+      {
+        "p": "One data platform across vehicles, equipment, sites and workers, rather than separate point tools. Integrations with vehicle makers, such as the Stellantis agreement in Europe, give access to factory-fitted vehicle data without extra hardware. Regulation, from emissions reporting to driver safety, adds demand for compliance tools."
+      }
+    ],
+    "right": [
+      {
+        "h3": "4. Is the share cheap?"
+      },
+      {
+        "p": "No. The shares trade on about 45 times consensus earnings for the next twelve months and about 53 times guided fiscal 2027 non-GAAP EPS of USD 0.76 to 0.78. The multiple has fallen sharply, from about 200 times in early 2025, because earnings estimates have more than tripled since then. Even so, a high multiple requires growth near 30% to continue."
+      },
+      {
+        "h3": "5. Main risks"
+      },
+      {
+        "p": "Valuation: any weak point in a quarterly report could trigger a sharp fall. Cash flow: device purchases, inventory built ahead of demand and higher supply chain costs weigh on free cash flow this year. Competition from Motive on price in trucking, Geotab's open ecosystem and incumbents such as Verizon Connect and Trimble. In Europe, customers increasingly want factory-fitted data without extra hardware, so Samsara must keep up with integrations with vehicle makers."
+      },
+      {
+        "h3": "6. What to watch next"
+      },
+      {
+        "p": "Third-quarter results on 3 December, against revenue guidance of USD 514m to 516m (+24%); net new ARR growth; the free cash flow margin; GAAP profitability, guided for the full year; AI agent adoption and new integrations with vehicle makers."
+      }
+    ],
+    "conclusion": "Samsara has turned a telematics business into a broader platform for physical operations, with growth near 30%, rising GAAP profits and large customers that keep adding products. The share price has not followed the growth: it trades a third below its early 2025 high, and the multiple has compressed as earnings rose. The case now depends on sustaining ARR growth near 30% while cash flow pressure proves temporary."
+  },
+  "charts": [
+    {
+      "title": "IOT: share price over two years",
+      "sub": "Daily close with 40-day and 200-day simple moving averages, USD, to 30 November 2026; dashed line: Q2 results",
+      "img": "chart1_price.png"
+    },
+    {
+      "title": "IOT: forward P/E and consensus EPS",
+      "sub": "Price over consensus earnings for the next twelve months (left) and those consensus earnings in USD (right)",
+      "img": "chart2_pe.png"
+    },
+    {
+      "title": "IOT: second-quarter fiscal 2027 growth",
+      "sub": "Growth year on year, quarter to early August 2026; large-customer ARR in orange",
+      "img": "chart3_growth.png"
+    }
+  ],
+  "sources": "Sources: Syz Research, Bloomberg, company data"
+}
