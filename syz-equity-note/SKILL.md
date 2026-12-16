@@ -109,7 +109,7 @@ Logo top right, then a 4 px bar with the orange gradient across the page width. 
 - Series colours in this order: Tiger Orange, Gold Yellow, Space Blue, Blueberry Blue, then the secondary palette. In consensus-surprise bar charts, positive bars Blueberry Blue and negative bars Tiger Orange.
 - Graph title centred above the plot, Light, Space Blue. Axis titles Bold italic uppercase, small. Thin Space Blue axis lines with tick marks; no top or right spines; light grid only if needed.
 - Legend on the right: a square colour marker, the variable name in Bold uppercase in the series colour, and a short supporting line in Light below.
-- Charts are built from the author's data (Bloomberg exports), never pasted as Bloomberg screenshots. In the note: "Chart 1 · <Ticker>: <what it shows>" with "Chart 1" in Tiger Orange, a Blueberry Blue subtitle line explaining the measure, the chart inside a framed box, and "Sources: Syz Research, Bloomberg, company data" below.
+- Charts are built from the author's data (Bloomberg exports), never pasted as Bloomberg screenshots. In the note: "Chart 1: <Ticker>: <what it shows>" (a colon after the chart number, never a middle dot "·") with "Chart 1" in Tiger Orange, a Blueberry Blue subtitle line explaining the measure, the chart inside a framed box, and "Sources: Syz Research, Bloomberg, company data" below.
 
 ```python
 import matplotlib.pyplot as plt
