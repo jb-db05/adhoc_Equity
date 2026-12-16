@@ -43,3 +43,6 @@ footer{margin-top:auto;display:flex;justify-content:space-between;font-size:10.5
 .sources li{margin-bottom:3px}
 .sources{font-size:11.5px;margin:4px 0 6px;padding-left:18px}
 .disc p{font-size:10.5px;line-height:1.45;margin-bottom:7px}
+.cover h2{margin:13px 0 5px}.cover p{margin-bottom:8px}
+.page>*{flex-shrink:0}
+.cover .cols p,.cover>p{font-size:12.5px;line-height:1.45}
