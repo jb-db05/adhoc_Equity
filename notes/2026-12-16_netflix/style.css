@@ -47,3 +47,4 @@ footer{margin-top:auto;display:flex;justify-content:space-between;font-size:10.5
 .page>*{flex-shrink:0}
 .cover .cols p,.cover>p{font-size:12.5px;line-height:1.45}.fiche .cols p{margin-bottom:6px}
 .fiche h3{margin:8px 0 2px}
+.cover .label{margin-top:12px}.cover .notice{margin-top:12px}.cover .grid4{margin-top:10px!important}.cover h2{margin:11px 0 5px}
