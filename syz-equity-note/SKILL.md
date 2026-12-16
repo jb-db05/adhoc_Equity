@@ -21,7 +21,7 @@ Use this skill whenever a Syz equity note is requested: an ad-hoc opinion on a s
 - **No broker names**, no analyst names, no sell-side ratings, **no target prices** and no ANR. Use broker research only as background; never reproduce a broker's proprietary analysis (estimates paths, search-trend data, sector growth assumptions). Rebuild the argument from company data and our own calculations.
 - **Never show an investor's entry price, unrealised loss or the rise needed to break even.** It hurts the reader and is irrelevant to the decision: the question is always the potential from today's price.
 - Say "an investor", never "the client". Do not write "client question" or "answers to client question".
-- No labels such as "Our view" or "Profile". No ALL-CAPS titles, no dashes used as separators, no "what the chart says" phrasing.
+- No labels such as "Our view" or "Profile". No ALL-CAPS titles, no dashes and **no middle dots ("·") used as separators** (use a colon: "Ad-hoc opinion: Media", "Chart 1: ABBN: ..."; a comma in the date line and footer), no "what the chart says" phrasing.
 - **Fundamentals come first.** Technical levels are illustrative reference points, phrased with "could" ("a move back above EUR X could confirm the improvement", "EUR Y is the level to watch on the downside"). Never make an entry or exit conditional on a chart level alone. Do not write the sentence "the fundamentals remain more important"; let the structure show it.
 - When a stock has been in a multi-year downtrend, a technical box adds little; ask whether to include it.
 - Be explicit about the house view when there is one ("We remain negative on European carmakers"), and make the structure consistent with it (order of strategies, conclusions, value-trap framing).
@@ -41,7 +41,7 @@ A4 pages of 794 x 1123 px (CSS), one HTML file per page, exported to PDF. Keep m
 5. Sources ("Sources: Syz Research, Bloomberg, company data", nothing else) and Important information (the disclaimer below, verbatim).
 
 **Earnings update**
-1. Section label "Earnings update · Sector", headline, date line "DD Month YYYY · Syz Research".
+1. Section label "Earnings update: Sector", headline, date line "DD Month YYYY, Syz Research".
 2. Key takeaways with coloured labels: Beat (Mint Green), Miss (Tiger Orange), Watch (Tiger Orange), Valuation (Blueberry Blue).
 3. A boxed row of four KPIs, each with a comparison line ("+8% vs. consensus" in Mint Green, "-17% vs. consensus" in Tiger Orange).
 4. Narrative section, Chart 1 (reported vs. consensus bars), Base case and implications, then two columns "What would strengthen our view" and "What would change our view".
@@ -74,13 +74,13 @@ Background is always white.
 - **Ad-hoc opinions always use Nunito** (Google Fonts) in every file, the PDF and the PowerPoint alike: Bold or ExtraBold for emphasis, Light or Regular for text. Never set Maison Neue in an ad-hoc opinion, even where it is installed, so the PDF and the PowerPoint look the same everywhere.
 - For other note types, the guideline font is **Maison Neue** (Bold and Light) where it is installed (PowerPoint, InDesign), with Nunito for HTML and web output.
 - Hierarchy (from the guidelines, scaled for A4):
-  - **Section label:** Light, Blueberry Blue, uppercase, wide tracking (letter-spacing about 0.4em), 9 to 10 px. Example: "EARNINGS UPDATE · INDUSTRIALS".
+  - **Section label:** Light, Blueberry Blue, uppercase, wide tracking (letter-spacing about 0.4em), 9 to 10 px. Example: "EARNINGS UPDATE: INDUSTRIALS".
   - **Headline:** Bold, sentence case, filled with the orange gradient, 26 to 30 px.
   - **Subhead 1:** Light, Space Blue, sentence case, 15 to 17 px (date line, intro lines).
   - **Subhead 2:** Bold, Tiger Orange, sentence case, 13 to 14 px (in-page headings such as "What would strengthen our view").
   - **Section headings in the body** (e.g. "Key takeaways", "Base case and implications"): Bold, Space Blue, 16 to 18 px.
   - **Paragraph:** Nunito 400, Space Blue, 12.5 to 13.5 px, line-height 1.5, justified.
-- Footer: 10.5 px, Space Blue, "Syz Research · <Note type> · DD Month YYYY" left, "n / N" right.
+- Footer: 10.5 px, Space Blue, "Syz Research: <Note type>, DD Month YYYY" left, "n / N" right.
 
 ### Logo
 
@@ -131,9 +131,9 @@ fig.savefig('chart.png', facecolor='white')
 ```html
 <div class="page">
   <header><img class="logo" src="syz-logo.png" alt="Syz"><div class="bar"></div></header>
-  <div class="label">Earnings update · Industrials</div>
+  <div class="label">Earnings update: Industrials</div>
   <h1 class="headline">ABB Q3 2026: record orders, a higher bar</h1>
-  <div class="sub1">20 October 2026 · Syz Research</div>
+  <div class="sub1">20 October 2026, Syz Research</div>
   <div class="box grid4">
     <div><div class="boxlabel">Technical trend</div><div class="boxvalue">Bearish</div></div>
     <div><div class="boxlabel">Support</div><div class="boxvalue">EUR 65.92</div></div>
@@ -141,7 +141,7 @@ fig.savefig('chart.png', facecolor='white')
     <div><div class="boxlabel">Trend would change above</div><div class="boxvalue">EUR 84.8</div></div>
   </div>
   ...
-  <footer><span>Syz Research · Earnings update · 20 October 2026</span><span>1 / 4</span></footer>
+  <footer><span>Syz Research: Earnings update, 20 October 2026</span><span>1 / 4</span></footer>
 </div>
 ```
 
@@ -206,13 +206,13 @@ s.shapes.add_picture('syz-logo.png', Mm(170), Mm(8), height=Mm(12))
 bar = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Mm(14), Mm(22), Mm(182), Mm(1.1))
 bar.line.fill.background(); bar.fill.gradient(); bar.fill.gradient_angle = 0
 stops = bar.fill.gradient_stops; stops[0].color.rgb, stops[1].color.rgb = TIGER, GOLD
-text(Mm(14), Mm(26), Mm(182), Mm(6), 'AD-HOC OPINION · MEDIA', 7.5, BLUEBERRY)
+text(Mm(14), Mm(26), Mm(182), Mm(6), 'AD-HOC OPINION: MEDIA', 7.5, BLUEBERRY)
 text(Mm(14), Mm(32), Mm(182), Mm(14), 'Headline in sentence case', 21, TIGER, bold=True)
 box = s.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Mm(14), Mm(50), Mm(182), Mm(20))
 box.adjustments[0] = 0.12; box.fill.solid(); box.fill.fore_color.rgb = RGBColor(255, 255, 255)
 box.line.color.rgb = SPACE; box.line.width = Pt(1.5); box.shadow.inherit = False
 s.shapes.add_picture('chart1_price.png', Mm(14), Mm(80), width=Mm(182))
-text(Mm(14), Mm(285), Mm(120), Mm(5), 'Syz Research · Ad-hoc opinion · 24 November 2026', 8)
+text(Mm(14), Mm(285), Mm(120), Mm(5), 'Syz Research: Ad-hoc opinion, 24 November 2026', 8)
 text(Mm(160), Mm(285), Mm(36), Mm(5), '1 / 4', 8, align=PP_ALIGN.RIGHT)
 prs.save('Syz_Company_ad-hoc_YYYY-MM-DD.pptx')
 ```
