@@ -34,10 +34,11 @@ Use this skill whenever a Syz equity note is requested: an ad-hoc opinion on a s
 A4 pages of 794 x 1123 px (CSS), one HTML file per page, exported to PDF. Keep margins wide and use boxes and lines to separate sections and give the reader breathing room.
 
 **Ad-hoc opinion / review of positions**
-1. Cover: section label, headline, date line, important notice, sector section in two columns ending with "What this means for investors". The important notice always ends with the sentence "This is not an investment recommendation."
+1. Cover: section label, headline, date line, important notice, row of four KPI tiles, then a **sector introduction**, then the company section in two columns ending with "What this means for investors". The important notice always ends with the sentence "This is not an investment recommendation."
+   - **Sector introduction (always on ad-hoc opinions):** a full-width section between the KPI row and the two columns, with an `h2` heading in sentence case naming the sector and its state (e.g. "Streaming: a maturing market", "Sportswear: a growing market, a more crowded field") and one justified paragraph of about 6 to 8 lines. It sets the scene for a reader who does not follow the sector: where demand comes from, who is gaining or losing share, the outside forces at work (regulation, tariffs, China, consumer), and it ends with one sentence placing the company in that picture. Use recent, verified figures only; competitors may be named, brokers may not. Keep it to one paragraph so the two columns below still fit on the page.
 2. Possible strategies (reviews only): intro stating the absence or presence of catalysts, two or three strategy cards, and an "In every case" box.
 3. One fiche per company: name and ticker, one-line orange subtitle, four KPI tiles, optional technical box, two columns with numbered sections (1. What the company does, 2. Why it could do well, 3. What sets it apart, 4. Is the share cheap? or Cheap, or a value trap?, 5. Main risks, 6. What to watch next) and a Conclusion block.
-4. Charts page (optional): one or two charts with a caption and "Sources: Syz Research, Bloomberg, company data".
+4. Charts page (optional): one or two charts with a caption and "Sources: Syz Research, Bloomberg, company data". Every chart on the page covers the same period: **five years** to the price date, or the full history available if the data is shorter (e.g. a recent listing). Say the period in the chart title and subtitle ("share price over five years", "to DD Month YYYY").
 5. Sources ("Sources: Syz Research, Bloomberg, company data", nothing else) and Important information (the disclaimer below, verbatim).
 
 **Earnings update**
@@ -109,6 +110,7 @@ Logo top right, then a 4 px bar with the orange gradient across the page width. 
 - Series colours in this order: Tiger Orange, Gold Yellow, Space Blue, Blueberry Blue, then the secondary palette. In consensus-surprise bar charts, positive bars Blueberry Blue and negative bars Tiger Orange.
 - Graph title centred above the plot, Light, Space Blue. Axis titles Bold italic uppercase, small. Thin Space Blue axis lines with tick marks; no top or right spines; light grid only if needed.
 - Legend on the right: a square colour marker, the variable name in Bold uppercase in the series colour, and a short supporting line in Light below.
+- **Time horizon:** every chart covers five years to the price date, or the maximum available if the history is shorter, and all charts in a note use the same start and end dates. Event markers (dashed lines) are optional; drop them when they would bunch together at that scale.
 - Charts are built from the author's data (Bloomberg exports), never pasted as Bloomberg screenshots. In the note: "Chart 1 · <Ticker>: <what it shows>" with "Chart 1" in Tiger Orange, a Blueberry Blue subtitle line explaining the measure, the chart inside a framed box, and "Sources: Syz Research, Bloomberg, company data" below.
 
 ```python
